@@ -6,8 +6,157 @@
 <description>A balanced daily brief: the day&#x27;s top stories with straight facts, left and right framings, and expert read on downstream effects. Plus markets and a sports watercooler.</description>
 <language>en-us</language>
 <atom:link href="https://news-recap-site.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Sat, 28 Nov 2026 07:00:00 -0500</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 07:00:00 -0500</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>Sun Nov 29, 2026 — Huang faces Congress this week after Trump brokered his return to Nvidia</title>
+<link>https://news-recap-site.pages.dev/archive/2026-11-29.html</link>
+<guid isPermaLink="true">https://news-recap-site.pages.dev/archive/2026-11-29.html</guid>
+<pubDate>Sun, 29 Nov 2026 07:00:00 -0500</pubDate>
+<description>Huang faces Congress this week after Trump brokered his return to Nvidia · After the midterm rebuke, Trump doubles down: new tariffs and an attack on GDP data · Iran vows Hormuz stays shut as OPEC+ meets today · Kyiv calls for Kushner and Witkoff to be removed as envoys after Kushner praised Putin</description>
+<content:encoded><![CDATA[<h2>The Big Stories Today</h2>
+
+<article>
+  <h3>Huang faces Congress this week after Trump brokered his return to Nvidia</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Nvidia's board voted unanimously on Nov 23 to reinstate Jensen Huang as CEO, about 11 days after he resigned over reports of an affair with Alice Huang (no relation), a former Megaspeed executive US authorities have suspected of Chinese intelligence ties. The shares jumped more than 30% that day (Fortune).</li>
+    <li>Trump told CNBC he "made the deal." CBS reports that Trump and VP Vance pressed the board, and that AG Todd Blanche confirmed Huang is not a Justice Department target. Officials made clear the assurances did not cover Alice Huang. The FBI and DOJ's national-security division are examining possible export violations involving Megaspeed and Super Micro (CBS).</li>
+    <li>The schedule: Huang sits for a closed-door transcribed interview with three House panels on Dec 1, Nvidia's general counsel appears Dec 2, and Senate Banking holds a public export-controls hearing where Commerce Secretary Lutnick has agreed to testify (Fortune).</li>
+    <li>Citing the Washington Post, Fortune reports Nvidia gave $25 million to Trump's White House ballroom project.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Fortune's framing is skeptical: its headline puts Trump's "made the deal" next to the ballroom gift, and it says the hearings will test whether Huang's return settled anything. Sen. Schumer has tied the donation to how the White House handled the intelligence questions, and Sen. Warren called the reinstatement reckless.</p>
+  <p><strong>Right view</strong></p>
+  <p>The right is split. Axios reports that MAGA figures are using the scandal to pull Trump away from Big Tech: Steve Bannon calls Huang a CCP "agent of influence" and wants chip sales to China cut off, and American Compass's Oren Cass calls Trump's China policy purely transactional. Trump-friendly outlets such as Breitbart (running AFP) have mostly relayed Trump's defense of Huang. Sen. Cornyn (R) also questioned Nvidia's claim of no national-security risk.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Whether the closed-door session leaks, and whether Lutnick's Senate testimony changes the H200 export approvals to China. Bills to tighten chip sales and require tracking after shipment could gain momentum with Democrats taking Congress in January. For investors, any new export curbs are the main risk to the 30% rebound.</p>
+  <p><em>Sources:</em> 
+    <a href="https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/">Fortune</a>
+    <a href="https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/">CBS News</a>
+    <a href="https://www.cnbc.com/2026/11/23/trump-nvidia-jensen-huang.html">CNBC</a>
+    <a href="https://axios.com/2026/11/16/maga-jensen-huang-chinese-spy-scandal-trump">Axios</a>
+    <a href="https://www.ms.now/news/nvidia-board-reinstates-jensen-huang-as-ceo">MS NOW</a>
+    <a href="https://www.breitbart.com/news/trump-says-would-not-mind-huang-being-reinstated-at-nvidia/">Breitbart</a>
+  </p>
+</article>
+
+<article>
+  <h3>After the midterm rebuke, Trump doubles down: new tariffs and an attack on GDP data</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Democrats won both the House and Senate on Nov 3. AP's post-holiday analysis says Trump is sticking to his agenda anyway (AP via News4Jax).</li>
+    <li>On Nov 25, USTR proposed Section 301 tariffs on China and 13 other economies over subsidized overcapacity. China would face 20% on most imports, rising to 40% if talks fail, and others 10–18% (Axios, AP via PBS). USTR's Jamieson Greer said nothing takes effect for at least a couple of months, and the US-China truce expires Jan 10 (AP).</li>
+    <li>After the Commerce Department revised Q3 GDP up to 4.3% from 3.4%, Trump called the earlier, pre-election figure a "purposeful" error and demanded an investigation. He offered no evidence. AP notes these revisions are routine and scheduled. The same release showed October PCE inflation running at 3.8% (AP via Spectrum).</li>
+    <li>In AP VoteCast, about two-thirds of voters said tariffs hurt the economy, and 7 in 10 said the economy is rigged for the wealthy.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>AP's analysis, carried widely, calls this an unusual response to a midterm loss and quotes Sen. Tim Kaine's "Read the room!" NPR and the Washington Post focus on the price pressure from new tariffs while inflation is running near 4%. Critics see the GDP attack as a repeat of Trump firing the BLS chief in 2025 over a jobs report.</p>
+  <p><strong>Right view</strong></p>
+  <p>National Review's editors break with the White House in "Repeal the Tariffs." They call the tariffs costly and often illegal, and urge lame-duck Republicans to repeal them or narrow them to strategic sectors before Democrats take over. The administration's case, voiced by Greer, is that Section 301 targets unfair foreign subsidies and replaces revenue lost after the Supreme Court struck down the emergency tariffs in February.</p>
+  <p><strong>Watch for</strong></p>
+  <p>USTR comment periods and hearings in December. China's response ahead of the Jan 10 truce deadline: Beijing calls overcapacity "a false narrative." The new Democratic Congress is expected to try to claw back tariff authority. Asian stocks and US futures fell on the announcement (Axios).</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.news4jax.com/news/politics/2026/11/28/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/">AP</a>
+    <a href="https://www.axios.com/2026/11/25/trump-tariffs-china">Axios</a>
+    <a href="https://pbs.org/newshour/politics/trump-administration-to-raise-tariffs-on-china-eu-brazil-and-others">PBS NewsHour</a>
+    <a href="https://www.washingtonpost.com/politics/2026/11/25/trump-proposes-new-tariffs-china-europe-other-trade-partners/">Washington Post</a>
+    <a href="https://npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners">NPR</a>
+    <a href="https://spectrumlocalnews.com/us/snplus/politics/2026/11/27/trump-gdp-data-commerce-department">AP via Spectrum</a>
+    <a href="https://www.nationalreview.com/2026/11/repeal-the-tariffs/amp/">National Review</a>
+  </p>
+</article>
+
+<article>
+  <h3>Iran vows Hormuz stays shut as OPEC+ meets today</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>In a Navy Day message, Iran's army chief, Maj. Gen. Amir Hatami, said the Strait of Hormuz will stay closed until Tehran's conditions are met, and vowed revenge for sailors lost on the Dena and Jamaran. IRGC chief Ahmad Vahidi said forces are ready to answer threats to Iran's maritime sovereignty (Gulf News, Tasnim).</li>
+    <li>The Saudi-led coalition says it shot down a Houthi ballistic missile aimed at Riyadh, a day after intercepting a cruise missile (Gulf News).</li>
+    <li>The US blockade of Iranian ports continues. The Pentagon has put the war's cost above $48 billion, and Trump says it is funded through January (Gulf News timeline).</li>
+    <li>OPEC+ meets today and is expected to hold output targets flat for Q1 2027. Delegates say a deal in principle was reached Friday, while Iraq and Kazakhstan dispute their capacity assessments (Bloomberg, Political.org).</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Left-leaning US coverage over the holiday weekend has been thin and has focused on the war's cost and its funding deadline. Democrats, who take Congress in January, say they will use the January funding cliff to force an exit plan.</p>
+  <p><strong>Right view</strong></p>
+  <p>Right-leaning outlets frame Iran's defiance as the reason to keep up the pressure. Benzinga reports former Secretary of State Mike Pompeo warning that any Iranian attempt to break the blockade could bring new US strikes. Fox's recent coverage has treated the ship disablings as evidence the blockade is working.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Brent settled at $95.44 Friday, up nearly 3% for the week, so Hormuz headlines are still moving crude. Rapidan expects OPEC+ to roll over its targets. Rystad sees a roughly 5 million b/d global surplus in 2027 if the strait reopens, which explains why the market swings so hard on any sign of a ceasefire.</p>
+  <p><em>Sources:</em> 
+    <a href="https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697">Gulf News</a>
+    <a href="https://tasnimnews.ir/en/news/2026/11/29/3760672/strait-of-hormuz-to-remain-closed-iran-army-chief">Tasnim</a>
+    <a href="https://bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say">Bloomberg</a>
+    <a href="https://political.org/2026/11/29/opec-set-to-hold-oil-output-targets-steady-into-early-2027-as-iran-war-and-capacity-disputes-persist/">Political.org</a>
+    <a href="https://www.benzinga.com/news/politics/26/11/63689758/mike-pompeo-iran-us-blockade-military-strikes-warning">Benzinga</a>
+  </p>
+</article>
+
+<article>
+  <h3>Kyiv calls for Kushner and Witkoff to be removed as envoys after Kushner praised Putin</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>In a podcast interview with Axel Springer's Mathias Döpfner released Nov 25, Jared Kushner called Putin a "grandmaster of politics." He also described the war as a proxy fight funded by Europe and called Russian envoy Kirill Dmitriev an "incredible friend" (PiQ, ByteWire).</li>
+    <li>Oleksandr Merezhko, who chairs the Rada's foreign affairs committee, said Kushner and Witkoff should be replaced. German lawmakers Marie-Agnes Strack-Zimmermann and Roderich Kiesewetter called the remarks Kremlin propaganda. The White House has not commented.</li>
+    <li>On the ground, a Russian attack on Kyiv on Nov 28 killed a woman and injured five, including a 5-year-old. The death toll from the Nov 27 strike in Nizhyn rose to seven (Ukrinform via Ukraine Daily).</li>
+    <li>Ukraine's Air Force says Russia launched 140 drones overnight and 101 were downed or suppressed.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Left-leaning outlets such as the Daily Beast and AlterNet say the interview shows Trump's envoys taking Moscow's narrative at face value. European officials say it undercuts Washington's claim to be an honest broker.</p>
+  <p><strong>Right view</strong></p>
+  <p>Right-leaning US outlets have barely covered the interview, and coverage is being led by European and left-leaning outlets. The administration's defenders have argued throughout the talks that a deal requires engaging Putin directly. Kushner pairs that with a proposed "Article 5-like" security guarantee for Ukraine.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Whether Trump publicly backs his envoys. The mid-December Miami G20 is still the target for a framework deal, and Moscow still rejects Kyiv's ceasefire-first sequencing. Zelenskyy has warned that a major Russian strike on the power grid is coming as winter sets in.</p>
+  <p><em>Sources:</em> 
+    <a href="https://piqmarkets.com/story/kushner-s-putin-praise-draws-calls-in-kyiv-to-remove-him-as-envoy">PiQ</a>
+    <a href="https://bytewire.news/calls-intensify-to-remove-trump-envoys-from-ukraine-talks-over-kushner-putin-praise/">ByteWire</a>
+    <a href="https://thedailybeast.com/kremlin-rushes-to-defend-jared-kushner-as-murky-deal-is-exposed/">Daily Beast</a>
+    <a href="https://www.alternet.org/jared-kushner-russia/">AlterNet</a>
+    <a href="https://thechrissampson.substack.com/p/ukraine-daily-november-29-2026-woman">Ukraine Daily</a>
+  </p>
+</article>
+
+<article>
+  <h3>Supreme Court takes up AR-15 bans on Wednesday</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>On Dec 2 the justices hear the consolidated cases <em>Grant v. Higgins</em> (Connecticut's post-Sandy Hook ban) and <em>Viramontes v. Cook County</em> (an Illinois county ordinance) (Hartford Courant, Reason).</li>
+    <li>The question is whether the Second Amendment protects owning AR-15-platform and similar semiautomatic rifles. Lower courts, including the Second Circuit, upheld Connecticut's law.</li>
+    <li>The Trump DOJ backs the challengers, and the Court has let the solicitor general argue (Guns.com). About a dozen states have similar bans, and a decision is expected by next summer.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>The Hartford Courant and gun-safety outlets such as The Trace stress the law's roots in Sandy Hook. They also stress Connecticut's argument that unusually dangerous weapons can be banned consistent with historical tradition.</p>
+  <p><strong>Right view</strong></p>
+  <p>Reason's Jacob Sullum and gun-rights outlets such as AmmoLand argue that, under <em>Heller</em> and <em>Bruen</em>, the millions of AR-15s in circulation make them arms "in common use" that cannot be banned.</p>
+  <p><strong>Watch for</strong></p>
+  <p>A ruling for the challengers would likely void bans in roughly a dozen states and shape magazine-limit fights. Firearms-maker stocks and state legislatures will be watching the justices' questions for signals.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.yahoo.com/news/politics/articles/connecticut-sandy-hook-era-assault-100000158.html">Hartford Courant</a>
+    <a href="https://www.yahoo.com/news/politics/articles/supreme-court-agrees-address-constitutionality-141534911.html">Reason</a>
+    <a href="https://www.scotusblog.com/cases/case-files/grant-v-higgins/">SCOTUSblog</a>
+    <a href="https://www.thetrace.org/2026/06/assault-weapons-bans-supreme-court-2a/">The Trace</a>
+    <a href="https://www.guns.com/news/2026/11/10/supreme-court-us-solicitor-general-can-argue-against-assault-weapon-bans">Guns.com</a>
+  </p>
+</article>
+
+<h2>Markets &amp; Economy</h2>
+<ul>
+  <li><strong>Friday close:</strong> In Friday's holiday session the S&amp;P 500 rose about 1.6% and the Dow gained 592 points (+1.2%) to 50,775. The Nasdaq 100 rose about 2.6% as the AI trade rebounded. For the week, the S&amp;P was up 1.3% and the Dow up roughly 1,550 points (Trading Economics).</li>
+  <li><strong>Oil:</strong> Brent January settled at $95.44 (−1.2%) Friday and was up almost 3% on the week. WTI settled at $83.08. OPEC+ decides on Q1 2027 output today (Political.org, Bloomberg).</li>
+  <li><strong>Gas:</strong> AAA's national average is $3.52 a gallon this morning.</li>
+  <li><strong>Other:</strong> Black Friday online spending hit a record of about $13.1 billion, up 11%, with price increases partly linked to the Iran war (Gulf News). Q3 GDP was revised to 4.3%, and October PCE inflation ran at 3.8%.</li>
+</ul>
+
+<h2>Sports Watercooler</h2>
+<ul>
+  <li><strong>Golf:</strong> Tiger Woods' Hero World Challenge runs Dec 3–6 in Albany, Bahamas, with a 20-player field and a $5M purse. Michael Brennan replaces Russell Henley (Golf Channel).</li>
+  <li><strong>Tennis:</strong> It's the off-season. Alcaraz won the ATP Finals over Zverev to close out a Vienna–Paris–Turin run and is now 350 points behind No. 1 Sinner. Sinner, out since July with a knee injury, plans to return at the Six Kings Slam exhibition in late December (ATP, ESPN).</li>
+  <li><strong>Squash:</strong> A quiet week on the PSA tour. The latest title was Sanjay Jeeva's four-game win over Alex Lau at the Singapore Classic (NST).</li>
+  <li><strong>WWE:</strong> At Survivor Series: WarGames in Houston on Saturday, Roman Reigns and The Bloodline won the men's WarGames but were beaten down afterward by The 946. Team Flair won the women's WarGames, and The Rock teased retirement (ESPN, SI, Yahoo headlines).</li>
+  <li><strong>Hockey:</strong> William Karlsson scored a hat trick as Vegas beat Montreal 6–2. Saturday also brought wins for Tampa Bay (over Florida), Pittsburgh (OT over Toronto) and Carolina (NHL.com).</li>
+  <li><strong>Soccer:</strong> In the Premier League on Saturday, Brentford won 4–0 at Manchester United, Leeds beat Coventry 3–0, and Ipswich drew 2–2 with Aston Villa (Sky Sports).</li>
+  <li><strong>Football:</strong> The NFL's Week 13 Sunday slate follows a wild Thanksgiving: Bears 39–35 over the Lions on a last-second Caleb Williams TD, the Eagles 39–38 over Dallas after trailing 31–10, and Bills 13–10 over the Chiefs on a 57-yard field goal. In college, Ohio State beat Michigan 45–0, Auburn upset Alabama 30–23, Washington beat Oregon in 2OT, and Texas beat Texas A&amp;M 16–6 (NFL.com, ESPN).</li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>Sat Nov 28, 2026 — US disables a sixth blockade runner as Iran vows to break the siege and Houthis aim a missile at Riyadh</title>
 <link>https://news-recap-site.pages.dev/archive/2026-11-28.html</link>
@@ -4469,154 +4618,6 @@
   <li><strong>Hockey:</strong> Thursday: Canadiens won 5-2 in Dallas behind two goals each from Cole Caufield and Alex Newhook, their fourth straight win. Matthew Schaefer's second goal won it in OT for the Islanders over the Wild, and the Blues beat the Bruins (NHL.com).</li>
   <li><strong>Soccer:</strong> Premier League Halloween slate: Chelsea vs. Man Utd (8:30 a.m. ET), Man City vs. Brighton and Spurs vs. Palace. The big one is Sunday: Liverpool vs. Arsenal at Anfield (11:30 a.m. ET), a test of Arsenal's title credentials (SI).</li>
   <li><strong>Football:</strong> College today: No. 3 Georgia vs. No. 17 Florida in Atlanta (3:30 ET, ABC), No. 2 Ohio State at USC and No. 1 Miami vs. North Carolina (both 7:30 ET). NFL Sunday night: Eagles at Commanders (NBC).</li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>Fri Oct 30, 2026 — Iran: Vance reaches out for talks while the US tells allies to brace for post-midterm strikes</title>
-<link>https://news-recap-site.pages.dev/archive/2026-10-30.html</link>
-<guid isPermaLink="true">https://news-recap-site.pages.dev/archive/2026-10-30.html</guid>
-<pubDate>Fri, 30 Oct 2026 07:00:00 -0400</pubDate>
-<description>Iran: Vance reaches out for talks while the US tells allies to brace for post-midterm strikes · Big Tech earnings rout: Alphabet has its worst day ever, Intel and Amazon sink after hours · Binance hit by the largest crypto heist in history, about $6.3 billion · Midterms, 4 days out: Trump scraps Kansas and Iowa rallies; Fox calls the Senate a toss-up</description>
-<content:encoded><![CDATA[<h2>The Big Stories Today</h2>
-
-<article>
-  <h3>Iran: Vance reaches out for talks while the US tells allies to brace for post-midterm strikes</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Vice President Vance sent a letter to Mohsen Rezaei, secretary of Iran's Supreme National Security Council, proposing direct talks as soon as next week in Qatar or Turkey. The Wall Street Journal broke the story; the New York Times reports Qatari mediators delivered the letter Sunday.</li>
-    <li>Trump said he did not direct Vance to restart talks and described the outreach as being about medical supplies. He says he will choose between a deal and renewed major operations after the Nov. 3 midterms.</li>
-    <li>Per the WSJ, US officials told Gulf states to prepare for a brief but intense operation after the election; AP sources say allies expect Iranian retaliation against energy infrastructure. A Patriot battery, an extra carrier group and a Marine unit are moving to the region.</li>
-    <li>In Hormuz, a tanker was burning Thursday and the IRGC claimed three ships hit mines in a lane the US says it cleared. Reuters reports Iran called Qatar's latest draft deal unacceptable; CBS says Iran's formal answer is expected around Saturday.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>Al Jazeera and other mainstream-left coverage frame the post-midterm timing as political: Trump ruled out new strikes before the vote, and critics argue a war decision is being held until after ballots are cast. The mixed signals between Vance and Trump are portrayed as an administration without a single Iran policy.</p>
-  <p><strong>Right view</strong></p>
-  <p>Hawkish voices on the right have been wary of Vance-led diplomacy since June, when Fox &amp; Friends' Brian Kilmeade and Ben Shapiro called an earlier Iran memorandum "JD's deal" (per Media Matters' roundup). Newsmax framed this week's letter as Vance courting a hard-liner while Trump threatens force, a "peace through strength" pairing. I could not retrieve fresh National Review or Free Press pieces on the letter.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Iran's reply to the Qatari draft (expected this weekend) and whether talks happen in Doha or Ankara next week. Rezaei warned Iran could hit US-linked infrastructure, including data centers. Any strike on Gulf energy would push Brent (already above $110) higher; the military has told Congress mine clearance in Hormuz could take months.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.hngn.com/articles/273610/20261029/vance-writes-iran-hardliner-allies-told-brace.htm">HNGN (WSJ/NYT/AP/Reuters roundup)</a>
-    <a href="https://www.semafor.com/article/10/29/2026/trump-weighs-post-midterms-iran-operations">Semafor</a>
-    <a href="https://www.newsmax.com/politics/iran-jd-vance-mohsen-rezaei/2026/10/28/id/1274375/">Newsmax</a>
-    <a href="https://www.aljazeera.com/amp/news/2026/10/9/is-trump-signalling-a-return-to-war-with-iran-after-the-midterms">Al Jazeera</a>
-    <a href="https://www.mediamatters.org/us-iran-relations/right-wing-hawks-absolve-trump-iran-mou-responsibility-blame-vance-instead">Media Matters (June)</a>
-  </p>
-</article>
-
-<article>
-  <h3>Big Tech earnings rout: Alphabet has its worst day ever, Intel and Amazon sink after hours</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Alphabet closed down about 12.6% Thursday, its biggest one-day drop on record, after missing revenue and profit estimates, reporting slower search-ad growth and negative free cash flow (Finimize puts it at -$9.1B) on heavy AI spending.</li>
-    <li>After the bell, Intel fell about 23% on a weak fourth-quarter revenue forecast ($15-16B), and Amazon fell about 7% as trailing free cash flow turned deeply negative (about -$42B, per CNBC) despite strong AWS results.</li>
-    <li>Microsoft was the outlier: Azure grew 48% and its shares were roughly flat. The S&amp;P 500 slipped 0.3% and the Nasdaq lost about 1.4%, though roughly 80% of S&amp;P stocks actually rose (TheStreet). Nasdaq-100 futures were down about 2% overnight (CNBC).</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>No clearly left-leaning outlet retrieved; this is mostly a financial-press story. Skeptical coverage, such as The Motley Fool's "Is Wall Street ignoring the risk?" piece, focuses on hyperscalers burning cash to build data centers, with concentration risk for ordinary 401(k) holders when a handful of megacaps drive the index.</p>
-  <p><strong>Right view</strong></p>
-  <p>Market-oriented and business-right coverage (Conservative Daily News relaying the Amazon miss; Seeking Alpha contributors) frames it as investors disciplining capital spending, not an AI collapse. Some note Google Cloud demand suggests capex is, if anything, too small.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Whether the selloff spreads at Friday's open. Asian markets already fell hard (reports say Korea's KOSPI dropped more than 5%). Analysts are watching Apple and Meta reactions, AI-related credit (data-center financing), and whether a narrow tech drawdown drags the whole index while yields sit above 5%.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-oct-29-2026">TheStreet</a>
-    <a href="https://www.stocktitan.net/articles/stock-market-today-live-october-29-2026">StockTitan</a>
-    <a href="https://www.cnbc.com/2026/10/29/stock-market-today-live-updates.html">CNBC</a>
-    <a href="https://www.cnbc.com/amp/2026/10/29/amazon-amzn-q3-earnings-report-2026.html">CNBC (Amazon)</a>
-    <a href="https://finimize.com/content/alphabets-ai-spending-turned-free-cash-flow-negative">Finimize</a>
-    <a href="https://www.fool.com/investing/2026/10/29/amazon-just-burned-usd42-billion-in-cash-chasing-ai-growth-is-wall-street-ignoring-the-risk/">Motley Fool</a>
-    <a href="https://seekingalpha.com/article/4960109-alphabet-record-selloff-reflects-fear-of-ai-spending-cloud-demand-says-capex-is-too-small">Seeking Alpha</a>
-  </p>
-</article>
-
-<article>
-  <h3>Binance hit by the largest crypto heist in history, about $6.3 billion</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Binance says roughly $6.3B was stolen and about $3B has been frozen; it suspended all deposits and withdrawals and pledged to cover user losses (Al Jazeera, Bloomberg, CNBC).</li>
-    <li>Blockchain analytics firm TRM Labs attributes the attack with "high confidence" to North Korea's TraderTraitor unit, linked to the Lazarus Group. Early findings point to a compromised engineer's laptop.</li>
-    <li>The previous record was Lazarus's $1.5B Bybit theft in 2025. Bitcoin fell about 5%, below $77,000. Stablecoin issuers Circle and Tether froze affected funds (CNBC).</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>I could not retrieve a distinct left-leaning take today. The likely line of attack: the world's biggest exchange, which settled US money-laundering charges in 2023, still had a single-laptop point of failure, which could be used to argue for stricter custody rules. Tech press (TechCrunch) is covering it straight.</p>
-  <p><strong>Right view</strong></p>
-  <p>I could not retrieve a distinct right-leaning take today. Crypto-industry outlets (CoinDesk, Cointelegraph) emphasize the speed of freezes and Binance's reimbursement pledge as evidence the system is maturing; the national-security angle (North Korea funding weapons through theft) is the likeliest bipartisan thread.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Withdrawals are expected to resume within about two days. Watch for a run on Binance once they do, US sanctions or Treasury action against laundering channels, and pressure on Congress's crypto market-structure push.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.aljazeera.com/economy/2026/10/30/binance-says-2-54bn-in-crypto-funds-frozen-amid-potential-security-issue">Al Jazeera</a>
-    <a href="https://www.bloomberg.com/news/articles/2026-10-29/binance-founder-says-possible-hack-of-exchange-bitcoin-falls">Bloomberg</a>
-    <a href="https://www.cnbc.com/2026/10/29/circle-tether-freeze-funds-impacted-by-potential-binance-security-issue.html">CNBC</a>
-    <a href="https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history">TRM Labs</a>
-    <a href="https://techcrunch.com/2026/10/29/binance-pauses-withdrawals-as-hackers-suspected-of-stealing-billions-in-crypto/">TechCrunch</a>
-    <a href="https://www.coindesk.com/business/2026/10/29/potential-multi-billion-binance-hack-hitting-crypto-markets">CoinDesk</a>
-  </p>
-</article>
-
-<article>
-  <h3>Midterms, 4 days out: Trump scraps Kansas and Iowa rallies; Fox calls the Senate a toss-up</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Trump cancelled in-person rallies in Salina, Kansas (Saturday) and Dubuque, Iowa (Sunday), switching to telephone rallies across nearly 20 states. He said he doesn't feel he has to go to Kansas (Al Jazeera).</li>
-    <li>Fox News Power Rankings rate the Senate a toss-up, moving Ohio to Lean Democrat and South Carolina to toss-up. A Fox poll has Sherrod Brown (D) leading Sen. Jon Husted (R) 52-47 in Ohio.</li>
-    <li>New CNN polling: Talarico (D) 49, Paxton (R) 43 in Texas; El-Sayed (D) 49, Rogers (R) 42 in Michigan. RealClearPolling's generic ballot is D+8.2.</li>
-    <li>Alaska: DOJ issued more than 30 subpoenas over an alleged scheme to put a second "Dan Sullivan" on the ballot; Vance called for an investigation and Mary Peltola's campaign denies involvement (Fox).</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>Al Jazeera and CNN read the cancellations as a sign the GOP is playing defense on its own turf, pointing to Trump's 37% approval in Wisconsin's Marquette poll. NPR's race rankings now treat Texas and Ohio as genuinely competitive.</p>
-  <p><strong>Right view</strong></p>
-  <p>RNC Chair Joe Gruters says telephone rallies let Trump reach more voters. Fox highlights Husted defending the trade agenda (Ohio added 10,000 manufacturing jobs in 20 months, he says) and NRSC chair Tim Scott campaigning in Michigan, where a September Fox poll had the race within the margin.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Prediction markets give Democrats very high odds for the House; the Senate likely comes down to Texas, Ohio, Alaska and Kansas. Alaska's result could be delayed by the ballot dispute. A Democratic House would open investigations and constrain Trump's agenda, including any Iran war authorization.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.aljazeera.com/news/2026/10/30/us-midterms-4-days-to-go-what-the-polls-say-as-trump-cancels-two-rallies">Al Jazeera</a>
-    <a href="https://www.foxnews.com/live-news/4-days-to-go-battle-for-control-of-congress-intensifies-as-midterms-reach-their-final-stretch-october-30">Fox News</a>
-    <a href="https://www.npr.org/2026/10/30/g-s1-149975/2026-midterms-senate-map">NPR</a>
-    <a href="https://thehill.com/homenews/campaign/6175621-midterm-elections-polls-close-results/">The Hill</a>
-    <a href="https://www.washingtonexaminer.com/live-blog/2026-midterm-elections-live-updates/">Washington Examiner (live)</a>
-  </p>
-</article>
-
-<article>
-  <h3>ECB holds at 2.5% as Lagarde announces she will leave early, in February</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>The ECB held its deposit rate at 2.5% after two hikes this year, warning that rising energy prices pose upside inflation risks. Eurozone inflation was 3.8% in September, nearly double target (Euronews).</li>
-    <li>Christine Lagarde will step down Feb. 7, 2027, about nine months early. No reason was given; reports tie the timing to France's April 2027 presidential election. Spain's Pablo Hernández de Cos and the Netherlands' Klaas Knot are seen as frontrunners.</li>
-    <li>French 10-year yields topped 5% last week for the first time since 2002 amid a budget standoff; Lagarde said the fix lies "at home in France."</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>European center-left coverage (Irish Times, RTÉ) emphasizes stability: the early exit lets the current French and German leaders shape the succession before a possible far-right win in France.</p>
-  <p><strong>Right view</strong></p>
-  <p>I did not retrieve a right-leaning outlet on this; coverage is mostly European and financial press. Bloomberg's framing is that the exit "compounds alarm" over oil and French debt.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Succession jockeying among EU governments, French bond spreads (about 155 bp over Germany) and whether the ECB's never-used bond backstop comes into play. A weaker euro makes oil, priced in dollars, even costlier for Europe.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.euronews.com/2026/10/29/ecb-holds-rates-at-25-as-lagarde-announces-early-exit-with-inflation-near-double-the-targe">Euronews</a>
-    <a href="https://www.bloomberg.com/news/articles/2026-10-29/ecb-holds-rates-as-lagarde-exit-compounds-alarm-over-oil-france">Bloomberg</a>
-    <a href="https://www.irishtimes.com/business/2026/10/29/ecb-holds-rates-steady-as-lagardes-departure-overshadows-decision/">Irish Times</a>
-    <a href="https://www.rte.ie/news/business/2026/1029/1597194-christine-lagarde/">RTÉ</a>
-  </p>
-</article>
-
-<h2>Markets &amp; Economy</h2>
-<ul>
-  <li><strong>S&amp;P 500:</strong> -0.3% Thursday, snapping a three-day win streak. <strong>Dow:</strong> lower. <strong>Nasdaq:</strong> about -1.4%, dragged by Alphabet. Breadth was strong outside tech. Nasdaq-100 futures were down about 2% overnight after Intel and Amazon.</li>
-  <li><strong>Oil:</strong> WTI about $102, Brent about $114 midday Thursday (TheStreet), easing slightly on Vance's diplomacy before Hormuz mine reports.</li>
-  <li><strong>Gas:</strong> AAA national average $4.23 per gallon, down 5 cents in a week; AAA says $100-plus crude is limiting further declines.</li>
-  <li><strong>Economy:</strong> Q3 GDP grew 3.4% annualized (above 3.1% expected). September PCE inflation rose to 3.6% year over year, core 3.1%; real consumer spending was flat. The Fed held at 3.75%-4.00% on Wednesday.</li>
-  <li><strong>Crypto:</strong> Bitcoin below $77,000 after the Binance hack.</li>
-</ul>
-
-<h2>Sports Watercooler</h2>
-<ul>
-  <li><strong>Baseball (bonus):</strong> The Brewers won the first World Series in franchise history, beating the Rays 4-1 in Game 5 Wednesday to take the series 4-1. William Contreras was named MVP; Jacob Misiorowski threw 5⅔ scoreless innings (ESPN).</li>
-  <li><strong>Golf:</strong> PGA Tour's VidantaWorld Mexico Open is under way in Nuevo Vallarta; Denny McCarthy, Austin Eckroat, Jeremy Paul and Sudarshan Yellamaraju shared the early lead at -3, with Max Homa and Ben Griffin a shot back (ESPN leaderboard, Round 1).</li>
-  <li><strong>Tennis:</strong> Upset day in Basel: Swiss wild card Jerome Kym beat top seed Ben Shelton, and Jan-Lennard Struff knocked out Novak Djokovic in a third-set tiebreak. Arthur Fils and Taylor Fritz advanced (ATP). The Paris Masters main draw starts Monday.</li>
-  <li><strong>Squash:</strong> No reliable PSA results retrieved today.</li>
-  <li><strong>WWE:</strong> SmackDown tonight in Charleston: Sami Zayn defends the Undisputed WWE Championship against Trick Williams, and Chelsea Green defends the Women's title vs. Nikki Bella. Cody Rhodes vs. Randy Orton is set for Crown Jewel, Nov. 7 in Riyadh.</li>
-  <li><strong>Hockey:</strong> Wednesday: Oilers blanked the Flames 4-0 and the Avalanche beat the Devils 5-2 (ESPN). Thursday results not retrieved.</li>
-  <li><strong>Soccer:</strong> Premier League: Man City and Arsenal level on 21 points after eight games (City ahead on goal difference), with Brighton third on 16 and Liverpool fourth on 15 (NBC Sports).</li>
-  <li><strong>Football:</strong> TNF: Packers 27, Panthers 19. Jordan Love threw for 288 yards and 3 TDs; Christian Watson had 113 receiving yards after returning from a chest-injury check; Green Bay sacked Bryce Young six times (Yahoo Sports).</li>
 </ul>]]></content:encoded>
 </item>
 </channel>
