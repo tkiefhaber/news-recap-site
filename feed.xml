@@ -6,8 +6,153 @@
 <description>A balanced daily brief: the day&#x27;s top stories with straight facts, left and right framings, and expert read on downstream effects. Plus markets and a sports watercooler.</description>
 <language>en-us</language>
 <atom:link href="https://news-recap-site.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Tue, 01 Dec 2026 07:00:00 -0500</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:00:00 -0500</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>Wed Dec 2, 2026 — Trump says the US no longer needs an Iran deal; Senate Democrats try to tie war-funding limits to the Dec. 11 stopgap</title>
+<link>https://news-recap-site.pages.dev/archive/2026-12-02.html</link>
+<guid isPermaLink="true">https://news-recap-site.pages.dev/archive/2026-12-02.html</guid>
+<pubDate>Wed, 02 Dec 2026 07:00:00 -0500</pubDate>
+<description>Trump says the US no longer needs an Iran deal; Senate Democrats try to tie war-funding limits to the Dec. 11 stopgap · Jensen Huang tells House investigators some Nvidia chips did reach China; he testifies publicly to the Senate Thursday · Schumer beats Van Hollen 38–12 and will lead a 56-seat Democratic Senate majority in January · Israel: Eisenkot signs coalition deals and could be sworn in next week, ending the Netanyahu era</description>
+<content:encoded><![CDATA[<h2>The Big Stories Today</h2>
+
+<article>
+  <h3>Trump says the US no longer needs an Iran deal; Senate Democrats try to tie war-funding limits to the Dec. 11 stopgap</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>On Tuesday Trump said the US no longer thinks it needs an agreement with Iran and that the naval blockade will stay "as long as we need." He also said he'd be fine if Congress declines to fund the war, which CBS says is likely after the new year.</li>
+    <li>Iran's parliament speaker, Ghalibaf, said the Strait of Hormuz stays shut while the blockade is in force. The IRGC claimed three more tankers hit mines on US-protected routes, which hasn't been independently confirmed. UKMTO counted at least 17 tankers struck in November. CENTCOM says more than 4,000 commercial ships have transited under US escort.</li>
+    <li>Sens. Duckworth, Kaine and Merkley put forward amendment text for the stopgap spending bill. It would bar Pentagon money for the "use of force in or against Iran," including the blockade, until Congress authorizes the war. Self-defense and evacuations are exempt. The stopgap needs 60 votes to pass before the Dec. 11 shutdown deadline.</li>
+    <li>Majority Leader Thune says Republicans are "looking at it." Armed Services chair Wicker says the language "needs more work."</li>
+    <li>AP reported that Netanyahu sought a US green light to strike Iran this week and was refused. His office called the report "fake news."</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Democrats say the core issue is constitutional: the war began Feb. 28 and Congress has never authorized it. Common Dreams calls it "Trump's illegal Iran war" and presents the amendment as overdue. Mainstream outlets (Breaking Defense, CBS) cover it more as a bargaining chip: Democrats would provide the votes for a stopgap in exchange for the limits, with extra munitions money for the GOP.</p>
+  <p><strong>Right view</strong></p>
+  <p>The Washington Examiner's Tom Rogan has argued the stalemate increasingly favors Trump, because the blockade is squeezing Iran's economy without a full return to war. Iran's rial is near 3 million to the dollar on the street (CBS). The Examiner's editorial board has argued for "no more lifelines for Iran." Hawks such as Mark Levin want renewed strikes instead. Per political.org, VP Vance is reported to favor a deal, a sign of division inside the administration.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Whether the amendment rides on the stopgap, possibly alongside the FY27 NDAA, before Dec. 11. Also watch Iran's promised attempt to "break" the blockade, and Iranian security chief Rezaei's threat against US-linked AI data centers in the Gulf. Oil jumped about 5% Tuesday on the no-deal comments and the mine claims, so energy prices remain the main channel to US consumers.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/">CBS News</a>
+    <a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a>
+    <a href="https://www.commondreams.org/news/democrats-iran-war-funding">Common Dreams</a>
+    <a href="https://www.washingtonexaminer.com/opinion/beltway-confidential/4693117/iran-war-stalemate-increasingly-suits-trump-more/">Washington Examiner</a>
+    <a href="https://www.washingtonexaminer.com/opinion/editorials/4698430/no-more-lifelines-for-iran/">Wash. Examiner editorial</a>
+    <a href="https://political.org/2026/12/02/trump-says-u-s-no-longer-needs-a-deal-with-iran-to-end-the-war-as-tehran-vows-to-break-the-stalemate/">Political.org</a>
+  </p>
+</article>
+
+<article>
+  <h3>Jensen Huang tells House investigators some Nvidia chips did reach China; he testifies publicly to the Senate Thursday</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Tuesday's closed-door session was with the leaders of the House Foreign Affairs and China select committees. In his written statement, Huang said Nvidia complied with export laws and never sold restricted chips to a customer it believed was diverting them. He said he did not believe Alice Huang, a former Megaspeed executive US officials suspect of spying for Beijing, was a spy, and that he shared nothing sensitive with her.</li>
+    <li>Rep. Gregory Meeks (D) said that under questioning Huang acknowledged advanced chips had reached China despite the controls. China committee chair John Moolenaar (R) said Huang had dropped his long-standing line that smuggling is "fake news."</li>
+    <li>Foreign Affairs chair Brian Mast (R) accused Huang of "willful blindness" and wants a "damage assessment." Trump called Huang's statement "very truthful."</li>
+    <li>Nvidia general counsel Tim Teter faces closed-door questions today. Huang testifies publicly before Senate Banking on Thursday.</li>
+    <li>Nvidia shares fell about 25% in November, then rose nearly 3% Tuesday after CFO Colette Kress said demand still exceeds supply.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Democrats are making this a story about the White House as much as Nvidia. Rep. Joaquin Castro alleged "deep corruption" in the administration (Fox News). Meeks said Huang disclosed that the administration solicited a $25M donation toward Trump's ballroom (Al Jazeera). NPR led with lawmakers' "willful blindness" charge.</p>
+  <p><strong>Right view</strong></p>
+  <p>The right is split. Fox News highlighted GOP critics: Rep. Ralph Norman asked "Why is he still in charge?" and Rep. Don Bacon pushed for a public hearing and questioned sending top chips to China. Trump, meanwhile, credits Huang's return with averting a "market collapse" and blames the chip-security lapses on the Biden era.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Thursday's public Senate testimony is the bigger market event, because questions about board knowledge and export compliance will be on the record. Tighter chip-tracking rules or new export restrictions would weigh on Nvidia and the AI-hardware complex, which only just bounced off November's rout.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing">Al Jazeera</a>
+    <a href="https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26">Fox News</a>
+    <a href="https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings">NPR</a>
+    <a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">TechCrunch</a>
+    <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">CNBC</a>
+  </p>
+</article>
+
+<article>
+  <h3>Schumer beats Van Hollen 38–12 and will lead a 56-seat Democratic Senate majority in January</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Senate Democrats reelected Chuck Schumer, 76, by secret ballot on Tuesday. It was the first contested race for the caucus's top job in roughly three decades.</li>
+    <li>Democrats flipped nine GOP seats in November and will hold a 56–44 majority when the new Congress convenes Jan. 3.</li>
+    <li>Van Hollen's backers included Bernie Sanders and newcomers Abdul El-Sayed (MI), Peggy Flanagan (MN) and Troy Jackson (ME). Kaine, Warner, Reed, Blumenthal and Fetterman backed Schumer. The Hill reports Jon Ossoff abstained.</li>
+    <li>Van Hollen conceded and appeared alongside Schumer afterward. Trump said Schumer "deserves it."</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>The Guardian focused on young progressives who called the result "a vote for the status quo." The Intercept and CNN both framed it as voters asking for change and getting Schumer. The Sunrise Movement called it a rejection of those voters, and National Nurses United, which endorsed Van Hollen, demanded accountability.</p>
+  <p><strong>Right view</strong></p>
+  <p>National Review framed it as Schumer fending off a "generational," more combative progressive wing, and noted El-Sayed's attacks on Schumer over AIPAC and Iran. Fox News highlighted Rep. Ocasio-Cortez conceding that voters want "generational change," which casts the party as divided even as it takes power.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Schumer's first tests come before he formally holds the gavel: the Iran war-funding fight and the Dec. 11 stopgap. A 56-seat majority still falls short of 60, so the filibuster debate will return quickly in January. Progressive groups say they'll keep up the pressure.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.nationalreview.com/news/schumer-bucks-progressive-challenge-to-remain-top-senate-democrat">National Review</a>
+    <a href="https://www.washingtonexaminer.com/news/senate/4817393/schumer-van-hollen-senate-majority-leader/">Washington Examiner</a>
+    <a href="https://www.yahoo.com/news/politics/articles/senate-democrats-reelect-chuck-schumer-180323091.html">AP via Yahoo</a>
+    <a href="https://newscord.org/article/chuck-schumer-re-elected-senate-majority-leader-after-van-hollen-challenge--Story_20261202_Americansvotedforcha451c8505">Newscord (15-outlet comparison)</a>
+  </p>
+</article>
+
+<article>
+  <h3>Israel: Eisenkot signs coalition deals and could be sworn in next week, ending the Netanyahu era</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>After the Oct. 27 election, Gadi Eisenkot has signed agreements with his allies, including Together, the Bennett–Lapid party. His bloc controls 48 of 120 Knesset seats, which would make it a minority government. Netanyahu's camp has 46.</li>
+    <li>Arab parties won a record 19 seats. Ra'am is expected to back the government from outside the coalition. Talks with ultra-Orthodox UTJ hinge on a draft-exemption law.</li>
+    <li>Eisenkot's mandate expires Dec. 6, with a possible two-week extension. A Times of Israel analyst expects a swearing-in early next week. Reported portfolios: Bennett at Finance, Lapid at Foreign Affairs, Liberman at Defense.</li>
+    <li>Trump has said Israel should not strike Iran until the new government is in place.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Haaretz's editorial board urged Eisenkot to form a government immediately, "before Netanyahu sends Israelis to shelters." That reflects the fear on Israel's center-left that an outgoing Netanyahu could restart strikes on Iran.</p>
+  <p><strong>Right view</strong></p>
+  <p>At a right-wing rally outside the Knesset, Netanyahu said a government reliant on Arab parties would be controlled by "enemy terror supporters" and would lead toward a Palestinian state (Times of Israel). Some centrist critics, including Times of Israel's Shalom Yerushalmi, fault the change bloc for reversing course on the Haredi draft to win over UTJ.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Netanyahu's camp lacks the 61 votes for a constructive no-confidence motion, so a minority government would be hard to topple (Times of Israel). The Jerusalem Post expects an Eisenkot government to reshape Israel's approach to Iran, which could lower the odds of a unilateral Israeli strike and ease oil's risk premium.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.inquirer.com/news/nation-world/new-israel-government-gadi-eisenkot-20261201.html">AP via Inquirer</a>
+    <a href="https://www.timesofisrael.com/eisenkots-minority-government-is-on-its-way-and-netanyahu-wont-be-able-to-bring-it-down/">Times of Israel</a>
+    <a href="https://www.haaretz.com/opinion/editorial/2026-12-01/ty-article-opinion/eisenkot-must-form-a-government-now-before-netanyahu-sends-israelis-to-shelters/000001a2-2e2e-d839-a9bf-2e2e82a00000">Haaretz</a>
+    <a href="https://www.timesofisrael.com/thousands-of-right-wingers-protest-at-knesset-netanyahu-coalition-with-arabs-would-destroy-israel/">Times of Israel (rally)</a>
+    <a href="https://jpost.com/israel-news/defense-news/article-916514">Jerusalem Post</a>
+  </p>
+</article>
+
+<article>
+  <h3>Briefly: Kim meets Xi, Trump's S-400 claim, OPEC drama, ship sunk near Suez</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li><strong>North Korea–China:</strong> Kim Jong-un met Xi Jinping on his first full state visit to China. It is the first such welcome for a North Korean leader since 1982.</li>
+    <li><strong>Turkey:</strong> Trump said Ankara agreed to give up its Russian S-400 system, which could reopen F-35 sales. Turkey hasn't confirmed it.</li>
+    <li><strong>OPEC:</strong> Saudi Arabia's energy minister said OPEC "is not breaking up." That followed a Reuters report that Iraq might quit over quotas and that the Trump administration had nudged Iraq and Venezuela to consider leaving. Baghdad denied it.</li>
+    <li><strong>Red Sea:</strong> The Russian cargo ship <em>Baltic Leader</em> likely sank off the Suez Canal after an attack by small craft and drones. The attacker hasn't been identified.</li>
+    <li><strong>UN:</strong> In the Security Council race for Secretary-General, the UAE's Lana Nusseibeh has eight backers but faces one veto-holder's opposition. Nine votes are needed.</li>
+  </ul>
+  <p><strong>Watch for</strong></p>
+  <p>Coverage of these items is mostly wire-driven (Reuters, AP) and roundup outlets. There are few distinct left/right takes yet.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.foreignexchanges.news/p/world-roundup-december-1-2026">Foreign Exchanges</a>
+    <a href="https://cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html">CNBC</a>
+    <a href="https://www.bnnbloomberg.ca/business/international/2026/11/27/us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-reuters-exclusive/">Reuters via BNN Bloomberg</a>
+  </p>
+</article>
+
+<h2>Markets &amp; Economy</h2>
+<ul>
+  <li><strong>S&amp;P 500:</strong> +0.83% to about 7,405 Tuesday. <strong>Dow:</strong> +0.22% to about 50,935. <strong>Nasdaq:</strong> +1.31% to about 24,800. December opened with an AI/semis rebound after a brutal November. Leaders were Bloom Energy (+18%, on a reported SpaceX data-center tie), Dell (+7.5%) and Robinhood (+6.5%, weekend trading from January). Futures are edging lower this morning (Motley Fool, CNBC).</li>
+  <li><strong>Oil:</strong> WTI settled at $86.41 (+4.6%) and Brent at $94.68 (+4.5%), rebuilding the Mideast risk premium after Trump's no-deal remarks and Iran's mine claims. Both had just posted their first down month since June (CMB News, Fortune).</li>
+  <li><strong>Gas:</strong> AAA's national average is $3.48, the first time below $3.50 since the early days of the Iran war. May's peak was $4.50 (Yahoo/AAA).</li>
+  <li><strong>Fed:</strong> A quarter-point <em>hike</em> on Dec. 9 is widely priced in. October PCE inflation was 3.8%, and Forbes cites oil, tariffs and the AI build-out as drivers. Tuesday's strong ISM manufacturing (55.4) and job openings (about 7.74M) reinforced that view. The 10-year yield is 4.93%.</li>
+  <li><strong>Other:</strong> Gold fell 0.8% to about $3,636. Iran's rial is near a record low of about 3 million per dollar on the street.</li>
+</ul>
+
+<h2>Sports Watercooler</h2>
+<ul>
+  <li><strong>Golf:</strong> Tiger Woods tees off at the Hero World Challenge Thursday at 11:57am ET with Justin Thomas. He says his lower body is moving better, he expects to finish near the bottom, and he's open to PGA Tour, Champions and senior-major starts in 2027. Separately, Bryson DeChambeau plays the Nedbank in South Africa in his first start since LIV's collapse, and Ian Poulter publicly criticized PIF/LIV for unpaid vendor debts (Golf Monthly).</li>
+  <li><strong>Tennis:</strong> Italy won its fourth straight Davis Cup, beating Spain 2–1 in Bologna. Musetti came from a set and a break down against Rafael Jódar, then teamed with Vavassori to beat Alcaraz/Granollers in the deciding doubles. Sinner (knee) sat out (Sky Sports).</li>
+  <li><strong>Squash:</strong> At the Hong Kong Open, the year's final major, Egypt's Elaraby upset world No. 1 Orfi, and Singh beat Makin to reach a first major quarterfinal (PSA).</li>
+  <li><strong>WWE:</strong> In more Raw fallout, Chad Gable earned a title rematch, IYO SKY kept the Women's IC title over Sol Ruca before Lyra Valkyria attacked her, and Penta and Je'Von Evans retained the tag titles (WWE.com, Wrestle Purists).</li>
+  <li><strong>Hockey:</strong> Panthers 6, Islanders 3: Brady Tkachuk scored twice, Seth Jones reached 500 career points, and Sorokin was pulled after two periods (ESPN). Simon Edvinsson reportedly signed a two-year, $19M offer sheet with Seattle, and Detroit has seven days to match (Yahoo Sports, Bleacher Report).</li>
+  <li><strong>Soccer:</strong> Premier League midweek, today: leaders Arsenal (29 pts, six clear) visit Brentford. Also Man City–Leeds, Liverpool–Sunderland, Newcastle–Man United, and red-hot Bournemouth (five straight wins) vs Brighton.</li>
+  <li><strong>Football:</strong> NFL.com's Week 13 power rankings have the 49ers and Bills (both 10–1) on top. Pittsburgh jumped nine spots to No. 12 after releasing Aaron Rodgers and beating Denver. Deshaun Watson's knee injury likely sinks Cleveland, and Baltimore has lost seven straight.</li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>Tue Dec 1, 2026 — Schumer vs. Van Hollen: Senate Democrats pick their next majority leader today</title>
 <link>https://news-recap-site.pages.dev/archive/2026-12-01.html</link>
@@ -4450,151 +4595,6 @@
   <li><strong>Hockey:</strong> Cutter Gauthier had his second career hat trick as the Ducks came back to beat Ottawa 6-3 on Sunday (NHL.com). Kochetkov (10-0) and McDavid's season-opening assist streak remain the storylines entering a full Tuesday slate.</li>
   <li><strong>Soccer:</strong> Champions League matchday 4 starts today. Atlético vs. Bayern, Villarreal vs. PSG, Barcelona vs. Aston Villa and Man United vs. Roma all kick off at 3pm ET. On Wednesday, Arsenal visits Slavia Prague, Liverpool visits Fenerbahçe and City visits Leipzig (Dimers).</li>
   <li><strong>Football:</strong> The Bears beat Seattle 34-17 on Monday Night Football to reach 6-2 and win three straight. D'Andre Swift ran for three touchdowns, Caleb Williams threw for 247 yards, and Jeffery Simmons recorded a sack in his Chicago debut (Yahoo Sports).</li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>Mon Nov 2, 2026 — Midterms eve: 54 million ballots in, Trump closes in Iowa and Kansas, and Maine is tied</title>
-<link>https://news-recap-site.pages.dev/archive/2026-11-02.html</link>
-<guid isPermaLink="true">https://news-recap-site.pages.dev/archive/2026-11-02.html</guid>
-<pubDate>Mon, 02 Nov 2026 07:00:00 -0500</pubDate>
-<description>Midterms eve: 54 million ballots in, Trump closes in Iowa and Kansas, and Maine is tied · Michigan shock: Democrat Haley Stevens endorses Republican Mike Rogers over El-Sayed · Iran: negotiators leave Doha with a draft deal in circulation; Tehran offers to reopen Hormuz in two days · Alaska: judge tosses DOJ bid to block Senate certification; Sullivan says he&#x27;ll accept the result</description>
-<content:encoded><![CDATA[<h2>The Big Stories Today</h2>
-
-<article>
-  <h3>Midterms eve: 54 million ballots in, Trump closes in Iowa and Kansas, and Maine is tied</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Polls open tomorrow, Nov. 3. The University of Florida early-vote tracker counts more than 54 million ballots already cast, up from about 50 million on Oct. 31 (CBS News). Republicans go in holding the House 219-214 and the Senate 53-47.</li>
-    <li>Democrats lead the RealClearPolling generic ballot 51.5% to 43.1%. CBS News polling gives Democrats an edge for the House. CBS lists Maine, Michigan, Ohio, Texas and Alaska as Senate toss-ups and has moved South Carolina to lean GOP. A new Fox News poll has Sen. Susan Collins and Democrat Troy Jackson tied 49-49 in Maine.</li>
-    <li>Trump ended his campaign with a roughly two-hour rally in Dubuque, Iowa, and a 90-minute one in Salina, Kansas, telling the Kansas crowd it was his last stop. AP reports hundreds left Salina before he finished. He has held more than two dozen rallies in 19 states since October.</li>
-    <li>Late items: Barack Obama endorsed Democrat Charles Booker against Rep. Andy Barr in Kentucky. In California, a federal judge ordered the Justice Department to stop threatening election officials over alleged noncitizen ballots (CBS News).</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>PBS NewsHour and AP-syndicated coverage cast Tuesday as a referendum on Trump's second term. They note his approval is at its second-term low and that he spent the final weekend defending red states rather than contesting ones Biden won. Al Jazeera's pre-vote guide quotes pollster Natalie Jackson saying the environment favors Democrats because of Trump's unpopularity and cost-of-living pressure.</p>
-  <p><strong>Right view</strong></p>
-  <p>Fox News's live coverage centers on Democratic infighting in Michigan and on Collins's charge that Chuck Schumer is running "outright lies" against her. GOP strategist Doug Heye told Al Jazeera that Republican voters may be undercounted by pollsters.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Jackson says she's "fairly confident" Democrats take the House while the Senate is unclear. Indiana and Kentucky close first tomorrow evening. Alaska's ranked-choice count and several close races could take days. Markets are treating a split Congress as the base case. A Democratic House would make oversight, tariffs and Iran war funding the main 2027 fights.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.cbsnews.com/live-updates/2026-midterm-elections-campaigns-weekend-before/">CBS News</a>
-    <a href="https://www.yahoo.com/news/politics/articles/trump-rallies-iowa-kansas-final-103939043.html">AP via Yahoo</a>
-    <a href="https://www.pbs.org/newshour/politics/as-early-voting-surges-trump-reshuffles-his-schedule-to-add-back-rallies-in-iowa-and-kansas">PBS NewsHour</a>
-    <a href="https://www.aljazeera.com/news/2026/11/1/us-midterms-2-days-to-go-what-polls-say-as-trump-el-sayed-hit-the-trail">Al Jazeera</a>
-    <a href="https://www.foxnews.com/live-news/midterm-elections-2026-haley-stevens-mike-rogers-michigan-november-2">Fox News</a>  </p>
-</article>
-
-<article>
-  <h3>Michigan shock: Democrat Haley Stevens endorses Republican Mike Rogers over El-Sayed</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Rep. Haley Stevens, who narrowly lost the August Democratic Senate primary to Abdul El-Sayed, endorsed Republican Mike Rogers on Sunday. She said she remains a Democrat and will back Democrats in about 90% of her races. The seat is open because Democratic Sen. Gary Peters is retiring.</li>
-    <li>The break followed a fight over a Rebellion PAC ad linking US military aid to Israel with grocery prices. Stevens called the ad antisemitic. El-Sayed said his campaign didn't make it and that he disagrees with it. Rep. Debbie Dingell then asked Stevens not to attend a Sunday unity event, calling her presence "way too distracting."</li>
-    <li>Schumer called it a "despicable betrayal." Stevens's chief of staff of eight years and several staffers resigned. El-Sayed's campaign says it raised more than $1.2 million afterward. Trump praised Stevens, invited her to join the GOP, and called El-Sayed a "jihadist." El-Sayed would be the first Muslim US senator.</li>
-    <li>More than 1.8 million Michiganders had voted before the endorsement. Reuters reports polls show El-Sayed has largely consolidated Democratic support.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>NPR and Al Jazeera focus on the timing: less than 48 hours out, and after Stevens said midweek she still wanted El-Sayed to win. Al Jazeera notes an AIPAC-affiliated super PAC spent tens of millions on Stevens in the primary. Progressive figures were harsher. Fox News collected posts from Mehdi Hasan, Hasan Piker and Cenk Uygur, with Hasan calling Stevens "evil."</p>
-  <p><strong>Right view</strong></p>
-  <p>The Washington Examiner frames the endorsement as a sign of a broader problem in the Democratic Party. It leads with Stevens's claim that El-Sayed has been "getting angrier and angrier" and that pro-Israel Democrats are being made to feel unwelcome. Fox News calls it a "bombshell," quotes the RNC on Rogers's cross-party appeal, and notes GOP Rep. Anna Paulina Luna offered Stevens her office's help, praising her for "putting country over party."</p>
-  <p><strong>Watch for</strong></p>
-  <p>Stevens beat El-Sayed in Wayne and Oakland counties, drawing Black and Jewish Democrats. Turnout there is the test of whether her move costs El-Sayed anything. Celinda Lake, a strategist working with El-Sayed's campaign, expects a "really close" race that hinges on turnout. Michigan is one of the seats that could decide Senate control.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.aljazeera.com/news/2026/11/1/why-did-democrat-haley-stevens-just-endorse-a-republican-for-us-senate">Al Jazeera</a>
-    <a href="https://www.npr.org/2026/11/01/nx-s1-6020993/michigan-senate-race-abdul-el-sayed-haley-stevens-mike-rogers">NPR</a>
-    <a href="https://www.cnbc.com/2026/11/01/michigan-senate-stevens-rogers-endorsement-el-sayed.html">CNBC</a>
-    <a href="https://www.washingtonexaminer.com/news/campaigns/congressional/4787543/stevens-el-sayed-split-broader-point-party/">Washington Examiner</a>
-    <a href="https://www.foxnews.com/media/el-sayeds-left-wing-allies-attack-evil-stevens-after-bombshell-rogers-endorsement">Fox News</a>
-  </p>
-</article>
-
-<article>
-  <h3>Iran: negotiators leave Doha with a draft deal in circulation; Tehran offers to reopen Hormuz in two days</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Iran's negotiators left Doha on Sunday. An official told Reuters the departure wasn't due to problems and that a draft proposal for a US deal is circulating, with a follow-up meeting possible. Deputy FM Kazem Gharibabadi relayed messages to Washington through Qatar.</li>
-    <li>FM Abbas Araqchi told Al Jazeera the Strait of Hormuz could reopen within two days of a deal, down from Iran's earlier seven-day plan. Spokesman Esmaeil Baghaei said nothing reopens unless the US naval blockade ends and Iran's other demands are met. Qatar's Al-Araby Al-Jadeed reports preliminary understandings on nuclear issues, shipping and financial incentives, with China and Russia as guarantors.</li>
-    <li>Trump says there will be no new attacks before the vote and that the US is "not in that much of a hurry." In Dubuque he said "at some point we're going to have to give them the hammer." Per Axios, Netanyahu pressed him in a "tough" call Saturday to strike right after the midterms. Trump described the call as "very good."</li>
-    <li>UKMTO reported a tanker hit by two unknown projectiles off Saudi Arabia, with all crew safe.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>NPR, reporting from Bahrain, focuses on Gulf anxiety. It questions the administration's line that Iran is "essentially finished," noting that the Revolutionary Guard can still hit Gulf states and has threatened undersea internet cables. The Guardian reported the two-day timetable as agreed. The Times of Israel called it conditional, a gap worth noting.</p>
-  <p><strong>Right view</strong></p>
-  <p>Fox News's live coverage stresses Trump's leverage: Iran's navy and air force are largely destroyed, and only "one or two" nuclear sites are left. It treats fuel prices tied to the war as a midterm liability that renewed strikes could reshape. The Washington Examiner has argued that operational signals point toward more strikes regardless of the talks.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Forbes's risk checklist puts Hormuz traffic at roughly two transits a day against a pre-war average of 138. War-risk insurance runs 6-10% of hull value, against about 0.25% before the war. A deal that ends the blockade would be the single biggest downside catalyst for oil. A post-election strike would likely send Brent back toward its October highs. Iran's army says any new round would last longer than the last.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.investing.com/news/commodities-news/iranians-have-left-doha-talks-draft-proposal-for-us-deal-being-circulated-official-says-4990460">Reuters</a>
-    <a href="https://www.ypradio.org/2026-11-01/gulf-region-on-edge-as-qatar-leads-talks-with-iran-to-stave-off-new-u-s-attacks">NPR</a>
-    <a href="https://themedialine.org/headlines/president-trump-weighs-renewed-iran-strikes-after-midterms-as-doha-talks-resume/">The Media Line</a>
-    <a href="https://newscord.org/article/iran-offers-two-day-strait-of-hormuz-reopening-if-us-accepts-demands-trump-threa--Story_20261102_7e727238">NewsCord (coverage comparison)</a>
-    <a href="https://www.foxnews.com/live-news/midterm-elections-2026-haley-stevens-mike-rogers-michigan-november-2">Fox News</a>
-    <a href="https://www.forbes.com/sites/frankahrens/2026/11/01/resumed-iran-strikes-15-warning-signs-business-leaders-should-watch/">Forbes</a>
-  </p>
-</article>
-
-<article>
-  <h3>Alaska: judge tosses DOJ bid to block Senate certification; Sullivan says he'll accept the result</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>US District Judge Sharon Gleason dismissed the Justice Department's suit on Sunday in a 20-page order. The suit sought to delay certification if GOP Sen. Dan S. Sullivan loses. She ruled DOJ lacked standing because it couldn't show a court order would fix its alleged injury. She added that it offered no "workable plan" to isolate ballots cast for the second "Daniel J. Sullivan" without breaking ballot secrecy.</li>
-    <li>DOJ says it will appeal to the 9th Circuit. Separately, it is running a criminal probe into how Daniel J. Sullivan Jr. got on the ballot and has subpoenaed several Democratic officials. No one has been charged.</li>
-    <li>Sen. Sullivan told CNN he'll accept the results but accused Mary Peltola's camp of cheating. He wouldn't say whether he'd back a refusal to certify, which Gov. Mike Dunleavy has floated. Peltola denies any role and calls the fight a distraction from high prices.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>NPR, MS NOW and the Anchorage Daily News headline it as Trump's attempt to block results being rejected. MS NOW stood out for highlighting Sullivan's pledge to accept the outcome. Peltola's campaign frames the lawsuit as a pre-emptive challenge to a race Republicans fear losing.</p>
-  <p><strong>Right view</strong></p>
-  <p>Fox News stresses that the case was dismissed on procedural grounds without reaching DOJ's core claim. It leans on the New York Times report that people tied to Peltola's campaign helped recruit the spoiler, and gives prominence to the appeal and criminal probe. Newsweek's headline emphasizes that the judge was Obama-appointed.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Alaska's ranked-choice tally means a result could take days or weeks. If Peltola wins narrowly, expect a 9th Circuit appeal and a fight over whether Dunleavy certifies. That could leave a seat in limbo during the battle for Senate control.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.cbsnews.com/news/judge-doj-lawsuit-alaska-senate-race-dan-sullivan/">CBS News</a>
-    <a href="https://www.aljazeera.com/news/2026/11/1/sullivan-vows-to-honour-alaska-race-outcome-us-judge-dismisses-doj-lawsuit">Al Jazeera</a>
-    <a href="https://www.npr.org/2026/11/01/nx-s1-6023766/doj-alaska-lawsuit-senate-race-dan-sullivan">NPR</a>
-    <a href="https://www.foxnews.com/politics/doj-set-appeal-ruling-alaska-senate-race-dispute-over-decoy-dan">Fox News</a>
-    <a href="https://www.washingtonexaminer.com/news/justice/4787398/judge-doj-delay-alaska-senate-dan-sullivan-lawsuit/">Washington Examiner</a>
-    <a href="https://newscord.org/article/judge-sharon-gleason-dismisses-doj-lawsuit-to-block-alaska-senate-results--Story_20261101_JudgedismissesDOJsAl9a14b62a">NewsCord</a>
-  </p>
-</article>
-
-<article>
-  <h3>Israel: officials say election results stand despite Likud's "stolen" claim; certification due this week</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Netanyahu's bloc has 53 seats and Gadi Eisenkot's opposition bloc 48, so neither has a majority in the 120-seat Knesset. Arab-led parties won a record 19 seats. Eisenkot's bloc plus the Arab parties would reach 67.</li>
-    <li>Likud alleges, without public evidence, that Arab parties "stole" the vote, including with Qatari money. Qatar calls it disinformation. Central Elections Committee chair Noam Sohlberg said in a joint video with the Shin Bet chief and attorney general that even if the suspicions are borne out, they wouldn't undermine the result.</li>
-    <li>Police arrested three activists allegedly carrying cash to bribe voters and linked them to Ra'am. Two were released Sunday, one under house arrest. Ra'am leader Mansour Abbas called the arrests undemocratic.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>Al Jazeera and the Times of Israel present the fraud claim as groundwork to delegitimize a possible Jewish-Arab government. The Times of Israel argues Netanyahu may be positioning for a repeat election in which Arab turnout drops. Eisenkot accuses him of a coordinated campaign to discredit the results.</p>
-  <p><strong>Right view</strong></p>
-  <p>The Jerusalem Post's coverage relays Likud's case: hundreds of testimonies, cash-filled envelopes tied to Ra'am, and banned voter-mobilization software, which Likud calls a "grave blow to Israeli democracy." The Post notes the allegations are unverified. US right-leaning coverage of the dispute is thin, and Israeli right-wing parties are making the case themselves.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Once results are certified, President Isaac Herzog nominates someone to try to form a government. Watch whether Eisenkot drops his earlier refusal to partner with Arab parties. That decision affects Israel's posture toward any renewed US strikes on Iran.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.aljazeera.com/news/2026/11/2/israeli-officials-say-results-stand-as-netanyahu-claims-election-stolen">Al Jazeera</a>
-    <a href="https://www.timesofisrael.com/netanyahu-isnt-acting-like-he-won-the-election-heres-what-that-could-mean/">Times of Israel</a>
-    <a href="https://www.jpost.com/israel-election-2026/article-913133">Jerusalem Post</a>
-    <a href="https://www.jta.org/2026/10/30/israel/israel-probes-alleged-qatari-election-meddling-in-arab-vote-as-netanyahu-claims-election-stolen">JTA</a>
-  </p>
-</article>
-
-<h2>Markets &amp; Economy</h2>
-<ul>
-  <li><strong>S&amp;P 500:</strong> futures +0.4-0.5% premarket after a down week; Friday close 7,578.97. <strong>Dow:</strong> futures +0.4-0.6% (Friday 51,785.82). <strong>Nasdaq:</strong> Nasdaq-100 futures +0.8% after the index's worst month since March 2025 (-5.2% in October), driven by disappointing AI-spending guidance from Alphabet and Microsoft (TipRanks, Yahoo Finance).</li>
-  <li><strong>Oil:</strong> WTI fell about 4% to roughly $99.50, back under $100. Brent fell about 4% to roughly $108.50 on signs of a US-Iran diplomatic path (Reuters, TipRanks).</li>
-  <li><strong>Gas:</strong> AAA national average $4.17 (Nov. 1), down from about $4.22 a week ago and $4.36 in early October. AAA says crude above $100 has limited further declines; today's drop under $100 gives some room.</li>
-  <li><strong>Other:</strong> 10-year yield about 4.91%. Gold about $3,913. Bitcoin is near $78,000 after Binance resumed withdrawals following last week's $6.3B hack. This week: ISM manufacturing today, Apple and Palantir after the close, then AMD, Qualcomm, ARM, Uber and McDonald's. Election Day is Tuesday and the October jobs report comes Friday.</li>
-</ul>
-
-<h2>Sports Watercooler</h2>
-<ul>
-  <li><strong>Golf:</strong> Andrew Novak won the VidantaWorld Mexico Open at 25-under, five clear of Steven Fisk and Kristoffer Ventura, for his first solo PGA Tour title. The win comes with a two-year exemption and spots in the Players and PGA Championship (Golf.com).</li>
-  <li><strong>Tennis:</strong> Unseeded Valentin Vacherot came back to beat Jiri Lehecka 2-6, 6-3, 6-3 for the Basel title, his second career title after Shanghai 2025 (ESPN/AP). The Paris Masters starts today.</li>
-  <li><strong>Squash:</strong> The US Open is underway in Philadelphia (Nov. 1-7). Top seeds Mostafa Asal and Amina Orfi, plus Paul Coll, Diego Elias, Hania El Hammamy and Nour ElSherbini, all won in straight games. Joel Makin and Nouran Gohar needed five (PSA).</li>
-  <li><strong>WWE:</strong> Raw is at Barclays Center tonight as part of a Raw/SmackDown double. The card includes a John Cena announcement, a Roman Reigns appearance, Chad Gable vs. Ethan Page for the IC title, and Penta, Je'Von Evans and Dragon Lee vs. The Vision. Crown Jewel is Saturday in Riyadh.</li>
-  <li><strong>Hockey:</strong> Pyotr Kochetkov made 26 saves as Carolina blanked Winnipeg 7-0. He's 10-0 to open the season, and the Jets have lost nine straight. McDavid had a goal and an assist in Edmonton's 4-1 win over the Rangers, extending his record season-opening assist streak to 15 games. He leads the league with 39 points (NHL.com, ESPN).</li>
-  <li><strong>Soccer:</strong> Kai Havertz scored, set up by Declan Rice after an Alisson giveaway, as Arsenal won 1-0 at Anfield. Florian Wirtz hit the crossbar for Liverpool. The win puts Arsenal top of the Premier League (NBC Sports, VAVEL).</li>
-  <li><strong>Football:</strong> Jayden Daniels and Washington rallied from 10-0 down to beat the Eagles 27-10 on Sunday Night Football. Philadelphia (2-6) has lost six straight without Jalen Hurts. The Giants (4-2-1) lead the NFC East, and Dallas (3-5) blew a lead to Arizona (Yahoo Sports).</li>
 </ul>]]></content:encoded>
 </item>
 </channel>
