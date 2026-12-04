@@ -6,8 +6,183 @@
 <description>A balanced daily brief: the day&#x27;s top stories with straight facts, left and right framings, and expert read on downstream effects. Plus markets and a sports watercooler.</description>
 <language>en-us</language>
 <atom:link href="https://news-recap-site.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 03 Dec 2026 07:00:00 -0500</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:00:00 -0500</lastBuildDate>
 <ttl>720</ttl>
+<item>
+<title>Fri Dec 4, 2026 — Huang tells senators chips are &quot;being smuggled,&quot; admits the affair, and confirms Trump and Vance helped bring him back</title>
+<link>https://news-recap-site.pages.dev/archive/2026-12-04.html</link>
+<guid isPermaLink="true">https://news-recap-site.pages.dev/archive/2026-12-04.html</guid>
+<pubDate>Fri, 04 Dec 2026 07:00:00 -0500</pubDate>
+<description>Huang tells senators chips are &quot;being smuggled,&quot; admits the affair, and confirms Trump and Vance helped bring him back · NSA warns AI discoveries threaten some encryption; bitcoin crashes to a two-year low · One week to a shutdown: Dec. 11 funding talks hinge on limits to the Iran war · WaPo: Trump has asked allies who could replace Hegseth; Trump calls it &quot;fake news&quot;</description>
+<content:encoded><![CDATA[<h2>The Big Stories Today</h2>
+
+<article>
+  <h3>Huang tells senators chips are "being smuggled," admits the affair, and confirms Trump and Vance helped bring him back</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>At Thursday's public Senate Banking hearing, Huang said he now believes computers containing Nvidia chips are being smuggled into China. He still maintains Megaspeed itself didn't divert chips, and says Nvidia is investigating reports of Blackwell chips turning up in China (TechPolicy.Press transcript, CNBC).</li>
+    <li>He admitted under oath to an affair with Alice Huang, the former Megaspeed executive US officials suspect of working for Chinese intelligence. He denied giving her sensitive information and said he doesn't believe she's a spy.</li>
+    <li>Huang said Trump called him twice during his brief ouster, and that VP Vance offered the board national-security assurances. He denied any quid pro quo. Reuters reports AG Todd Blanche told Trump and Vance he had no evidence Huang was a threat (via Fox News).</li>
+    <li>The committee authorized a subpoena for Commerce Secretary Lutnick if he skips his Dec. 17 public hearing. House Intelligence Chair Crawford wants Huang before his panel on Dec. 9. Separately, AP and The Hill report that general counsel Tim Teter's closed-door account contradicted Huang's.</li>
+    <li>Nvidia announced a chief compliance officer, a board national-security committee and chip-tracking technology. The stock slipped 0.7% Thursday.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Ranking member Elizabeth Warren accused Huang of misleading the public, investors and regulators. NPR's takeaways and NBC's live coverage put the administration's role at the center of the story. Incoming Democratic chairs, including Rep. Gregory Meeks, signal the inquiry will carry into January and reach the White House. Sens. Whitehouse and Booker want the communications behind the "assurances" (Fox News, NPR, NBC News).</p>
+  <p><strong>Right view</strong></p>
+  <p>Fox News frames the GOP-led grilling as handing Democrats ammunition before they take power. Chair Tim Scott warned about a "cover up crew," Kennedy questioned how Huang missed the red flags, and Tillis asked whether the board felt political pressure. The White House calls Democratic oversight "weaponized." Trump says Congress should investigate but should drop it if nothing turns up.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Lutnick's Dec. 17 appearance is the next pressure point on the administration's export approvals. Any confirmed Blackwell diversion raises the odds that chip-tracking mandates such as the Chip Security Act pass before year-end. AP reported this week that investors fear exactly that outcome, which would add compliance costs for Nvidia.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/">TechPolicy.Press</a>
+    <a href="https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/">Washington Post</a>
+    <a href="https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html">CNBC</a>
+    <a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony">NPR</a>
+    <a href="https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436">NBC News</a>
+    <a href="https://www.foxnews.com/politics/trump-vance-backed-tech-titan-now-republicans-handing-dems-ammunition-before-even-take-power">Fox News</a>
+    <a href="https://www.justsecurity.org/166729/early-edition-december-3-2026/">Just Security</a>
+  </p>
+</article>
+
+<article>
+  <h3>NSA warns AI discoveries threaten some encryption; bitcoin crashes to a two-year low</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>The NSA said "frontier" AI companies reported findings that affect the security of some cryptographic systems in use today, and told national-security system operators to speed up their move to post-quantum cryptography. It named no algorithm (Yahoo Finance, Breaking Defense).</li>
+    <li>A joint NSA–CISA–White House cyber office statement says there is no immediate, widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle endorsed guidance to adopt NIST's post-quantum standards "as soon as possible" (BBC, Yahoo Finance).</li>
+    <li>On Nov. 30, Anthropic published four papers it says unreleased Claude models produced. They lower confidence in the structured lattices behind the new ML-KEM and ML-DSA standards. It's unclear whether they're what the NSA meant (VentureBeat).</li>
+    <li>Bitcoin fell about 12% in 24 hours to roughly $51,000–52,000, its lowest in more than two years, and more than $1B of leveraged longs were liquidated in four hours. Ether dropped toward $1,545. Cybersecurity stocks rallied: Palo Alto Networks rose 14% and Cisco 7.5% (Yahoo Finance, CNBC).</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>NPR's explainer focuses on what ordinary users and institutions should do and stresses the "harvest now, decrypt later" risk to stored data. Futurism's coverage reads the advisory as a sign AI labs have effectively broken major protocols. Some cryptographers agree it's serious: Filippo Valsorda reads the advisory as pointing to classical attacks on widely used elliptic curves, though the NSA hasn't confirmed that (VentureBeat).</p>
+  <p><strong>Right view</strong></p>
+  <p>Market-skeptic and crypto-friendly outlets call it a panic. ZeroHedge frames officials' and tech firms' reassurances as a walk-back after the "bitcoin bloodbath." It notes bitcoin's signatures don't use lattice cryptography and quotes Coinbase's security chief dismissing the coverage as FUD. Vitalik Buterin faults labs and officials for vague disclosures that cause more harm than the research itself.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Whether any lab or agency names the specific algorithms affected. Elliptic curves would hit bitcoin and TLS directly. Morgan Stanley calls crypto "bruised, not broken": its 2027 middle range is about $51K–$116K and its bear case is $25K–31K. Expect budget pressure toward post-quantum migration at banks and agencies, which is a tailwind for security vendors. Scott Aaronson says the Anthropic result isn't an imminent danger but warns that attack costs usually improve.</p>
+  <p><em>Sources:</em> 
+    <a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html">Yahoo Finance</a>
+    <a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">CNBC</a>
+    <a href="https://www.npr.org/2026/12/03/nx-s1-6063516/nsa-and-ai-companies-say-data-encryption-is-at-risk-heres-what-that-means">NPR</a>
+    <a href="https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers">VentureBeat</a>
+    <a href="https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/">Breaking Defense</a>
+    <a href="https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings">Al Jazeera</a>
+    <a href="https://www.zerohedge.com/crypto/bitcoin-crashes-2-year-low-ai-encryption-panic-morgan-stanley-says-crypto-bruised-not-broken">ZeroHedge</a>
+  </p>
+</article>
+
+<article>
+  <h3>One week to a shutdown: Dec. 11 funding talks hinge on limits to the Iran war</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Government funding runs out Dec. 11. Republicans hold both chambers until Jan. 3 but need Democratic votes to reach 60 in the Senate. A lapse would be the fourth shutdown of Trump's second term (AP via Yahoo).</li>
+    <li>The main vehicle is the Duckworth–Kaine–Merkley amendment. It bars funds for offensive action against Iran without congressional approval but allows defense. Its provision on enforcing the naval blockade is the main sticking point.</li>
+    <li>Thune calls the talks a "work in progress" and Jack Reed calls the compromise a "very good foundation." Sen. John Kennedy (R) says he'll help give Democrats cover but warns that defunding the blockade means a shutdown. Speaker Johnson hasn't committed to bringing a Senate deal to the House floor.</li>
+    <li>Van Hollen and some progressives oppose any bill that funds the war. Shaheen and Welch say a shutdown wouldn't end it. Schumer is putting the onus on Republicans.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Common Dreams highlights Duckworth's complaint that Democratic leaders are "missing in action" and her call to cut off war funding now. A Time op-ed argues Congress must stop funding the war outright. Progressive groups see the Dec. 11 deadline as the best leverage Democrats will have before they take control in January.</p>
+  <p><strong>Right view</strong></p>
+  <p>The Washington Times frames the shutdown talks as hinging on "pausing" the war. Jewish Insider reports hawks' warnings that ending blockade enforcement would hand Tehran economic relief. Kennedy calls the offense–defense line a "fiction" but is open to a face-saving deal.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Blockade language is the whole ballgame. A deal that leaves enforcement intact likely passes the Senate, but a cut-off risks a Trump veto and a shutdown into the new Congress. Anything that loosens the blockade would add supply to oil markets. Brent is already about 11% below where it was a month ago.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html">AP / Yahoo</a>
+    <a href="https://www.washingtontimes.com/news/2026/dec/3/negotiations-avert-shutdown-hinge-pausing-war-iran/">Washington Times</a>
+    <a href="https://jewishinsider.com/2026/12/tammy-duckworth-tim-kaine-war-blockade-iranian-ports-funding/">Jewish Insider</a>
+    <a href="https://www.commondreams.org/news/iran-war-funding-shutdown">Common Dreams</a>
+    <a href="https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/">Time</a>
+    <a href="https://www.huffpost.com/entry/iran-war-funding-democrats-trump-administration_n_6b107752e4b0d2eeb43609ea">HuffPost</a>
+  </p>
+</article>
+
+<article>
+  <h3>WaPo: Trump has asked allies who could replace Hegseth; Trump calls it "fake news"</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Citing four people familiar with the matter, The Washington Post reports that Trump has polled aides and allies on possible replacements for Defense Secretary Pete Hegseth. Names floated include CIA Director John Ratcliffe, Gov. Ron DeSantis and Sen. Dan Sullivan. The Post said it was unclear whether Trump intends to act.</li>
+    <li>Trump called the report "false and completely without merit" and said he's "very happy" with Hegseth. Pentagon spokesman Sean Parnell says Hegseth plans to serve out the term (The Hill, Newsweek).</li>
+    <li>Context: Rep. Massie's impeachment articles were shelved 211–204 on Nov. 10. The Iran war is unpopular and Republicans lost the midterms. Kalshi puts Hegseth's odds of leaving before July at 59%, down from about 80% right after the election (Newsweek).</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>Democrats see an opening. Rep. James Walkinshaw renewed calls for impeachment, and Speaker-designate Hakeem Jeffries stands by his criticism. Newsweek notes impeachment could return once Democrats take the House in January.</p>
+  <p><strong>Right view</strong></p>
+  <p>LifeZette and other pro-Trump outlets cast it as Trump "torching" a weak, anonymously sourced report. The White House credits Hegseth with stopping Iran's nuclear program and with the Maduro operation.</p>
+  <p><strong>Watch for</strong></p>
+  <p>Trump's pattern is to poll friends before acting, so watch whether Ratcliffe or DeSantis gets floated publicly. A change mid-war and mid-shutdown fight would complicate the war-funding talks above. Prediction markets are the quickest read on how seriously Washington takes the report.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.washingtonpost.com/national-security/2026/12/02/trump-has-asked-allies-about-who-could-replace-hegseth-pentagon/">Washington Post</a>
+    <a href="https://thehill.com/homenews/administration/6256143-donald-trump-blasts-washington-post-reporting-pete-hegseth-replacements/">The Hill</a>
+    <a href="https://www.yahoo.com/news/politics/articles/pete-hegseth-removal-odds-democrats-215827400.html">Newsweek</a>
+    <a href="https://www.lifezette.com/2026/12/trump-fiercely-backs-hegseth-and-torches-replacement-report/">LifeZette</a>
+    <a href="https://qz.com/trump-asks-allies-hegseth-replacement-washington-post-120326">Quartz</a>
+  </p>
+</article>
+
+<article>
+  <h3>Israel: Bennett's own lawmakers defect to Eisenkot, reviving a bid to end the Netanyahu era</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>Bennett said Wednesday he won't back an Eisenkot government that depends on the Arab-led Joint List. All six members of his Knesset faction then broke with him and opened direct talks with Eisenkot (Reuters, Al Jazeera, Times of Israel).</li>
+    <li>The seat math: Eisenkot's bloc has 48 of 120 seats, Netanyahu's camp 46, Arab-led parties 19 and UTJ 7. Eisenkot's aides say a confidence vote would pass 48–46 if the Joint List and Ra'am abstain.</li>
+    <li>His first deadline from President Herzog is Dec. 6. AP and BBC report he could ask for a two-week extension. UTJ's support is unresolved, with draft exemptions as the sticking point.</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>CNN ties Netanyahu's grip on power to the anti-Arab sentiment it says he has stoked. Haaretz and Al Jazeera treat the defections as Bennett being sidelined and the anti-Netanyahu bloc consolidating. Eisenkot has called Netanyahu's campaign against Arab citizens racist and urged respect for the minority.</p>
+  <p><strong>Right view</strong></p>
+  <p>In a video message, Netanyahu warned that a government relying on Arab parties would be partnered with and controlled by "terror supporters," and he called for protests. Bennett's stand reflects a long-held position on the Israeli right that Arab-backed coalitions are illegitimate. JNS has been reporting closely on Eisenkot's reliance on Ra'am.</p>
+  <p><strong>Watch for</strong></p>
+  <p>A confidence vote around Dec. 6, or an extension. A minority government could survive vote by vote, but the Times of Israel notes a missed budget deadline would force new elections. A change in government would shift Israel's posture on the Iran war and Gaza, which bears on the US funding fight.</p>
+  <p><em>Sources:</em> 
+    <a href="https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot">Al Jazeera</a>
+    <a href="https://www.timesofisrael.com/bennett-dumped-by-his-own-faction-after-upending-eisenkots-bid-for-government/">Times of Israel</a>
+    <a href="https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/">Washington Post</a>
+    <a href="https://www.thenationalnews.com/news/mena/2026/12/03/naftali-bennett-faces-revolt-after-ruling-out-support-for-israeli-government-backed-by-arab-majority-parties/">The National</a>
+    <a href="https://newscord.org/article/gadi-eisenkot-moves-closer-to-forming-israeli-government-after-bennett-faction-b--Story_20261204_IsraelsEisenkotclose904eba82">Newscord (16-outlet comparison)</a>
+    <a href="https://www.jns.org/opinion/column/yisrael-medad/the-eisenkot-tug-of-war">JNS</a>
+  </p>
+</article>
+
+<article>
+  <h3>Russia hits Kyiv in daylight for a third straight day, damaging the German embassy</h3>
+  <p><strong>Facts</strong></p>
+  <ul>
+    <li>At least 20 people were killed in Kyiv over Dec. 1–3, including five at the Oazis mall on Thursday. Strikes also hit the National Opera during a rehearsal, a medical library and the German embassy. No embassy staff were hurt (Meduza, BBC).</li>
+    <li>Germany summoned Russia's ambassador. Foreign Minister Wadephul promised a "proportionate response," and Defense Minister Pistorius addressed Putin directly in Russian. Russia's foreign ministry had told diplomats to leave Kyiv hours before the Dec. 2 strike.</li>
+    <li>Zelensky is pressing for air defenses. Sixty Patriot interceptors are awaiting US approval (Reuters).</li>
+  </ul>
+  <p><strong>Left view</strong></p>
+  <p>The Guardian reports Western diplomats are vowing to stay in Kyiv, calling their presence politically important. One warns a diplomat will eventually be killed and governments will have to decide how to respond. Zelensky's appeal for the held-up Patriots is getting wide play in left-leaning and European coverage.</p>
+  <p><strong>Right view</strong></p>
+  <p>US right-leaning coverage is thin. The story is being driven by European and wire outlets, and we found no notable Fox, National Review or Examiner commentary by Friday morning. The administration's focus has been on Iran.</p>
+  <p><strong>Watch for</strong></p>
+  <p>What Berlin's "proportionate response" turns out to be: sanctions, Taurus missiles or expelled diplomats. Watch too whether the US signs off on the 60 Patriots. Russia's daytime strikes on central Kyiv, and its warning to diplomats to leave, put pressure on European capitals to respond.</p>
+  <p><em>Sources:</em> 
+    <a href="https://meduza.io/en/feature/2026/12/04/russia-strikes-kyiv-in-daylight-for-a-third-straight-day-hitting-a-mall-the-national-opera-a-library-and-the-german-embassy">Meduza</a>
+    <a href="https://united24media.com/war-in-ukraine/kyiv-wakes-to-a-third-consecutive-day-of-russian-attacks-as-shopping-center-strike-kills-at-least-four-24919">United24</a>
+    <a href="https://www.yahoo.com/news/articles/germanys-wadephul-vows-tough-response-125347751.html">Reuters / Yahoo</a>
+    <a href="https://www.justsecurity.org/166729/early-edition-december-3-2026/">Just Security (BBC, Reuters roundup)</a>
+  </p>
+</article>
+
+<h2>Markets &amp; Economy</h2>
+<ul>
+  <li><strong>S&amp;P 500:</strong> 7,405.98 (+0.06%). <strong>Dow:</strong> 51,156.87 (−0.20%). <strong>Nasdaq:</strong> 24,773.02 (+0.34%) at Thursday's close. Futures fell early Friday after the WSJ reported OpenAI is behind its internal Q4 revenue targets: Nasdaq 100 futures were down about 2%, S&amp;P about 1% (Reuters, Yahoo Finance).</li>
+  <li><strong>Jobs report today, 8:30 a.m. ET:</strong> Consensus is about 80K payrolls (prior 165K) with unemployment at 4.1%. Polymarket puts a quarter-point Fed <em>hike</em> next week at about 94%. The 10-year yield is near 5.07%.</li>
+  <li><strong>Oil:</strong> WTI fell 3% Thursday to about $84 and was near $82.60 early Friday. Brent was around $96, down about 11% from a month ago but still about 52% above a year ago (Fortune, Yahoo Finance).</li>
+  <li><strong>Gas:</strong> The AAA national average is $3.50, down 5 cents since Thanksgiving and about 32 cents below November's record $3.82 average, but still above the sub-$3 level of a year ago.</li>
+  <li><strong>Other:</strong> C3.ai fell 34% after pulling its FY27 guidance. DexCom dropped 16% on a proposed Medicare change to glucose-monitor coverage.</li>
+</ul>
+
+<h2>Sports Watercooler</h2>
+<ul>
+  <li><strong>Golf:</strong> Matt Fitzpatrick shot 65 to lead the Hero World Challenge in the Bahamas at −7 after Round 1, chasing his fourth title of 2026. Tiger Woods shot a 77 in his return and is last in the 20-man field (PGA Tour).</li>
+  <li><strong>Tennis:</strong> The Next Gen ATP Finals start Dec. 9 in Reggio Calabria, with Martin Landaluce as top seed. Italy's wild card for the No. 514 Pierluigi Basile is drawing criticism (Yahoo Sports).</li>
+  <li><strong>Squash:</strong> At the Platinum Hong Kong Open, world No. 1 Mostafa Asal beat India's Abhay Singh 11-5, 11-5, 11-1 in Thursday's quarterfinals. Semis run this weekend and the final is Sunday (ThePrint, PSA).</li>
+  <li><strong>WWE:</strong> SmackDown is in Grand Rapids tonight for Survivor Series fallout after Rey Mysterio's Team Mexico beat Team USA. Cody Rhodes, CM Punk and Gunther are advertised, and Trick Williams is expected to answer Damian Priest (Last Word on Sports).</li>
+  <li><strong>Hockey:</strong> The Rangers routed the Sharks 10-3. Florida edged Toronto 2-1, Colorado blanked Detroit 4-0 and Nashville shut out Chicago 6-0 (NHL, Canadian Press).</li>
+  <li><strong>Soccer:</strong> Arsenal were held 1-1 at Brentford on an 88th-minute equalizer and now lead Man City by six points. City (2-0 vs. Leeds), Liverpool (2-1 vs. Sunderland, stoppage-time winner) and Chelsea (2-1 vs. Palace) all won. Newcastle beat Man United 2-1 (dave.sport).</li>
+  <li><strong>Football:</strong> On Thursday night the Chiefs beat the Rams 17-10 at SoFi, with Kenneth Walker III back, to move to 9-3 and stay atop the AFC West. LA fell to 7-5 (ESPN, Yahoo Sports).</li>
+</ul>]]></content:encoded>
+</item>
 <item>
 <title>Thu Dec 3, 2026 — Iran claims another tanker hit a mine in Hormuz as Senate Republicans weigh a &quot;landing spot&quot; on Democrats&#x27; war-funding limits</title>
 <link>https://news-recap-site.pages.dev/archive/2026-12-03.html</link>
@@ -4451,153 +4626,6 @@
   <li><strong>Hockey:</strong> Adrian Kempe scored a hat trick in his return from injury as the Kings beat the Sharks 7–2, with four assists from Panarin. Also: Panthers 5, Blackhawks 3; Senators 2, Sabres 1; Kraken 2, Flames 1 on Beniers' OT breakaway.</li>
   <li><strong>Soccer:</strong> In the Champions League, Como beat Lens 9–1, matching the competition's record margin, and Fenerbahçe came back to beat Liverpool 3–2 for the Reds' first loss of the season. Real Madrid won late at AEK, and Arsenal and Man City also won. PSG lead the table.</li>
   <li><strong>Football:</strong> TNF tonight is Jaguars at Ravens (8:15 ET, Prime). Baltimore starts undrafted rookie QB Joe Fagnano after losing its top two quarterbacks.</li>
-</ul>]]></content:encoded>
-</item>
-<item>
-<title>Wed Nov 4, 2026 — Democrats sweep Congress, flipping both the Senate and the House</title>
-<link>https://news-recap-site.pages.dev/archive/2026-11-04.html</link>
-<guid isPermaLink="true">https://news-recap-site.pages.dev/archive/2026-11-04.html</guid>
-<pubDate>Wed, 04 Nov 2026 07:00:00 -0500</pubDate>
-<description>Democrats sweep Congress, flipping both the Senate and the House · Trump says the losses aren&#x27;t on him as the GOP blame game starts · US strikes Iran&#x27;s Qeshm Island as Hormuz talks stall; post-election strike plans in focus · California voters appear to reject the nation&#x27;s first billionaire wealth tax</description>
-<content:encoded><![CDATA[<h2>The Big Stories Today</h2>
-
-<article>
-  <h3>Democrats sweep Congress, flipping both the Senate and the House</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>AP called the Senate for Democrats Tuesday night and the House early Wednesday. Hakeem Jeffries is now in line to become the first Black House speaker.</li>
-    <li>Senate flips include Ohio (Sherrod Brown over Sen. Jon Husted), Kansas (Adam Hamilton over Sen. Roger Marshall), Iowa (Josh Turek over Ashley Hinson), North Carolina (Roy Cooper), South Carolina (Annie Andrews over Darline Graham) and Texas, where James Talarico beat Ken Paxton to end the GOP's 32-year statewide winning streak there. Forbes reports Troy Jackson unseated Sen. Susan Collins in Maine. Democrats held Georgia (Ossoff), New Hampshire (Pappas) and Minnesota (Flanagan).</li>
-    <li>Republicans held Florida's Senate seat (Ashley Moody, about 51–48) and the governorship (Byron Donalds), plus Wyoming (Harriet Hageman). Some House races and ranked-choice counts in Maine and Alaska are still being tallied. Cook Political Report had projected Democratic House gains of up to about 25 seats.</li>
-    <li>Exit polls: about 60% of voters disapproved of Trump's job performance, and about 90% called cost of living a major factor. Gas averaged $4.15 on Election Day, the first Election Day above $4 (AAA, via Forbes).</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>The Guardian calls it a "blue wave" that hands Democrats real power to check Trump's agenda. MS NOW and Daily Kos treat the Texas and Kansas wins as signs the map has been redrawn, not just a normal midterm swing. AP's takeaways frame it as voters rebuking two years of a compliant GOP Congress. Democrats are already signaling oversight: likely Oversight chair Rep. Robert Garcia told Fox News Digital, "Lawyer up."</p>
-  <p><strong>Right view</strong></p>
-  <p>Fox News called it an "unprecedented blue wave," pointing to GOP losses with Hispanic, young, independent and rural voters, and led with Democrats' investigation threats. Ben Shapiro called it a "wipeout" and said the president was effectively on the ballot. The pro-Trump NY Post ran a "blue tsunami" front page that pinned the losses on him, and the WSJ editorial board called for a GOP reckoning. In The Free Press, editors asked whether this was a referendum on Trump or the usual second-term penalty.</p>
-  <p><strong>Watch for</strong></p>
-  <p>AP and PBS expect gridlock: Trump has vowed to veto Democratic priorities, and a Democratic Senate can now block his judicial and Supreme Court picks. Expect House subpoenas on the Iran war, DHS and administration ethics starting in January. Stalled spending fights and the debt limit move to the top of the lame-duck agenda. Analysts will also watch whether Democrats can hold voters who turned out against Trump rather than for the party (Free Press).</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.pbs.org/newshour/politics/democrats-take-control-of-the-senate-after-winning-key-midterm-races">PBS/AP</a>
-    <a href="https://www.forbes.com/sites/saradorn/2026/11/04/midterm-election-results-live-updates-democrats-sweep-house-and-senate-in-stunning-rout/">Forbes</a>
-    <a href="https://www.foxnews.com/politics/democrat-seize-house-control-stunning-blue-tsunami-vow-retribution-against-trump-admin">Fox News</a>
-    <a href="https://www.theguardian.com/us-news/2026/nov/04/midterm-election-takeaways-trump">Guardian</a>
-    <a href="https://www.nbcnews.com/politics/2026-election/democrats-house-control-midterm-election-wins-trump-check-rcna603397">NBC News</a>
-    <a href="https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/11/03/565938/talarico-paxton-senate-race-texas-results/">Houston Public Media</a>
-    <a href="https://www.thefp.com/p/republicans-midterms-2026-defeat-reactions">Free Press</a>
-  </p>
-</article>
-
-<article>
-  <h3>Trump says the losses aren't on him as the GOP blame game starts</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>In a phone interview with Fox News, Trump said he doesn't see the results as a hit on him, noted he "wasn't on the ballot," and said Republicans "just didn't inspire" voters. On Truth Social he said he would have won in a landslide.</li>
-    <li>CNN reports Trump blamed his own handpicked candidates. The NYT reports other Republicans put the blame squarely on him. A CBS headline says he acknowledged the Iran war played a part.</li>
-    <li>Going in, his approval sat near 38% in Nate Silver's tracker. Before the vote he floated a preemptive pardon for Elon Musk if Democrats won.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>PBS says the results leave Trump with sharply reduced political capital at home and abroad. Rolling Stone and HuffPost focus on the deflection, saying a president who campaigned in nearly every battleground can't separate himself from the result. The common argument on the left, echoed in AP exit-poll coverage, is that the backlash was about prices, the war and corruption, not candidate quality.</p>
-  <p><strong>Right view</strong></p>
-  <p>The right is split. Loyalists on Fox emphasize Trump's point that he wasn't on the ballot and blame weak candidates and turnout, noting Georgia's GOP vote fell short of strategists' targets. The Murdoch papers and conservative commentators (NY Post, WSJ editorial board, Shapiro) argue the war, gas prices and tariffs were Trump's choices and that voters judged him. Caitlin Flanagan wrote in The Free Press that kitchen-table costs drove the anger.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Lame-duck dynamics: watch whether GOP senators facing 2028 races start breaking with the White House on Iran war powers and tariffs. Leadership fights in the House GOP conference are likely. Also watch for aggressive executive actions and pardons before the new Congress is sworn in on Jan. 3.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.cnn.com/2026/11/04/politics/trump-republican-reacts-midterm-losses">CNN</a>
-    <a href="https://www.nytimes.com/2026/11/04/us/politics/trump-republicans-blame-midterms.html">NYT</a>
-    <a href="https://www.pbs.org/newshour/politics/trump-says-democrats-did-a-good-job-blames-republican-candidates-for-midterm-losses">PBS</a>
-    <a href="https://www.hollywoodreporter.com/news/politics-news/ben-shapiro-2026-midterms-wipeout-republicans-president-ballot-1236747358/">Hollywood Reporter (Shapiro)</a>
-    <a href="https://www.huffpost.com/entry/new-york-post-donald-trump-cover-2026-midterms_n_6aead7e0e4b0f78622d78b2f">HuffPost (NY Post cover)</a>
-    <a href="https://www.thefp.com/p/wipeout">Free Press</a>
-  </p>
-</article>
-
-<article>
-  <h3>US strikes Iran's Qeshm Island as Hormuz talks stall; post-election strike plans in focus</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>US forces hit an Iranian anti-aircraft site on Qeshm Island, near the Strait of Hormuz, early this week. Officials called the strikes "defensive," a response to Iranian fire at a US aircraft. Trump called it "minor" and said it "wasn't war."</li>
-    <li>Iran's Mohsen Rezaei said the US reply to Tehran's seven-condition plan to reopen Hormuz was "not convincing." The conditions include lifting sanctions and ending the US naval blockade. Qatar says it is relaying proposals in real time and working toward an interim deal (Al Jazeera, CBS/Reuters).</li>
-    <li>US media reported CENTCOM had plans for strikes that could start as soon as today, with three carriers arriving in the region. Bloomberg reports Trump is now playing down that prospect after the midterm rout.</li>
-    <li>Shipping attacks continue: UKMTO reported a tanker hit by two projectiles off Oman, and a dhow attack in the strait killed one seafarer.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>NPR and the Guardian frame the war, now in its ninth month, as a central driver of the GOP's losses, and Democrats are expected to push war-powers votes as soon as they take control. Critics such as John Mearsheimer, quoted by Al Jazeera, warn that another short bombing campaign won't achieve US goals and could pull the US into a longer war.</p>
-  <p><strong>Right view</strong></p>
-  <p>Fox News emphasizes the strikes' defensive nature and Trump's claim that Iran's forces have been "decapitated." AP reports Netanyahu is pressing Trump for a decisive post-election campaign. Trump told the FT the US is "getting everything we want," and he has also said US aid to Israel will end by year-end.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Qatar expected feedback from both sides within about 36 hours. A deal to reopen Hormuz would likely knock oil sharply lower. Renewed large-scale strikes would push Brent back toward the $115+ levels seen in late October. Iran has hinted at hitting Gulf undersea cables or European targets if attacked.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.aljazeera.com/news/2026/11/4/iran-says-us-reply-to-hormuz-plan-unconvincing-trump-confirms-strikes">Al Jazeera</a>
-    <a href="https://www.cbsnews.com/live-updates/iran-war-us-trump-negotiations-midterms/">CBS News</a>
-    <a href="https://www.bloomberg.com/news/articles/2026-11-04/trump-plays-down-prospect-of-strikes-on-iran-after-midterm-rout">Bloomberg</a>
-    <a href="https://www.foxnews.com/live-news/iran-war-news-us-strikes-qeshm-island-trump-midterms-11-03-26">Fox News</a>
-    <a href="https://www.cnbc.com/2026/11/03/iran-us-vance-trump-strikes.html">CNBC</a>
-    <a href="https://npr.org/2026/11/03/g-s1-151445/up-first-newsletter-midterms-election-day-iran-war-lindsay-clancy">NPR</a>
-  </p>
-</article>
-
-<article>
-  <h3>California voters appear to reject the nation's first billionaire wealth tax</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>With about half the expected vote counted, Prop. 40, a one-time 5% tax on the net worth of the state's roughly 200 billionaires, was losing about 44–56 (San José Inside). The union sponsor had projected about $100 billion for healthcare and education over five years.</li>
-    <li>Rival Prop. 42, which bans wealth taxes, was leading about 55–45. If it finishes with more yes votes than Prop. 40, it overrides the tax under the state constitution. Prop. 41 was trailing.</li>
-    <li>Opponents spent about $317 million, including $102 million from Sergey Brin. Gov. Newsom backed Prop. 42, while the state Democratic Party and labor federation backed Prop. 40.</li>
-    <li>Elsewhere, local measures on data centers were on ballots in Ohio, Illinois, Wisconsin and Florida. Ohio alone had 21, including outright bans in 13 municipalities (Forbes).</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>Progressive backers and the California Budget &amp; Policy Center argue the state faces deep health-care cuts and that the measure was buried by record billionaire spending. Some on the left note that a Democratic wave still didn't carry a wealth tax, even in California.</p>
-  <p><strong>Right view</strong></p>
-  <p>Business groups and conservative outlets read the result as proof that even blue-state voters reject wealth taxes, warning that the threat alone was pushing founders and capital out of California. They see Newsom's support for Prop. 42 as confirmation. Coverage so far comes mostly from California outlets; national right-leaning coverage is thin.</p>
-  <p><strong>Watch for</strong></p>
-  <p>California counts slowly, so final margins could take weeks. Expect legal fights over how competing measures interact if margins tighten. The data-center votes are an early test of local backlash against AI infrastructure, a theme Amundi's Aidan Yao flagged as a market risk.</p>
-  <p><em>Sources:</em> 
-    <a href="https://www.sanjoseinside.com/politics/californians-reject-nations-first-wealth-tax-on-billionaires/">San José Inside</a>
-    <a href="https://calmatters.org/health/2026/11/california-election-2026-prop-40-41-42/">CalMatters</a>
-    <a href="https://sfstandard.com/2026/11/03/billionaire-tax-trailing-early-returns/">SF Standard</a>
-    <a href="https://www.kpbs.org/news/politics/2026/11/03/california-billionaire-tax-trailing-in-early-returns">KPBS</a>
-  </p>
-</article>
-
-<article>
-  <h3>Wall Street whipsaws on the blue sweep, then steadies</h3>
-  <p><strong>Facts</strong></p>
-  <ul>
-    <li>Overnight, Nasdaq-100 futures fell as much as 2.4% and S&amp;P 500 futures 1.4% as the Democratic sweep became clear. Asian markets slid too. By early Wednesday, US futures had recovered to small gains (Reuters via Yahoo Finance; The National).</li>
-    <li>Tuesday's close: S&amp;P 500 +0.36%, ending a three-day losing streak; Nasdaq +0.83% on a chip rebound; Dow −197 points, dragged down by Apple (StockTitan, Motley Fool).</li>
-    <li>Apple fell 1.9% (about $94 billion in market value) despite record September-quarter revenue of $114.5 billion, after warning that rising memory-chip costs will squeeze holiday-quarter margins.</li>
-  </ul>
-  <p><strong>Left view</strong></p>
-  <p>Democratic-leaning analysts argue divided government has historically been fine for stocks. They say a Congress that can rein in tariffs and the Iran war could reduce the biggest sources of inflation risk.</p>
-  <p><strong>Right view</strong></p>
-  <p>Market-focused conservatives worry about tougher tech and AI regulation, an end to further tax cuts, and investigations that add policy uncertainty. Futures falling hardest in the Nasdaq reflects that concern.</p>
-  <p><strong>Watch for</strong></p>
-  <p>Amundi's Aidan Yao told Reuters the midterms are less a referendum on Trump than on AI: if the AI trade faces restrictions, the outlook for growth, inflation and Fed policy gets much murkier. The 10-year yield near 4.9–5% and gold above $4,000 suggest investors are still hedging.</p>
-  <p><em>Sources:</em> 
-    <a href="https://finance.yahoo.com/markets/stocks/articles/us-stock-index-futures-steady-083456013.html">Reuters/Yahoo Finance</a>
-    <a href="https://www.thenationalnews.com/business/markets/2026/11/04/asian-equities-and-us-stocks-futures-slump-amid-blue-sweep-in-us-polls/">The National</a>
-    <a href="https://www.stocktitan.net/articles/stock-market-today-live-november-3-2026">StockTitan</a>
-    <a href="https://www.fool.com/coverage/stock-market-today/2026/11/03/stock-market-today-nov-3-markets-edge-higher-as-semiconductor-stocks-rebound/">Motley Fool</a>
-  </p>
-</article>
-
-<h2>Markets &amp; Economy</h2>
-<ul>
-  <li><strong>S&amp;P 500:</strong> +0.36% Tuesday. <strong>Dow:</strong> −197 pts (−0.38%). <strong>Nasdaq:</strong> +0.83%. Futures early Wed: S&amp;P ~7,611 (+0.2%), Dow ~52,121 (+0.4%), Nasdaq ~28,365 (+0.2%) after an overnight dip.</li>
-  <li><strong>Oil:</strong> Brent settled at $103.60 Tuesday (−1.1%) on deal hopes after briefly topping $105 on the Qeshm strike. WTI December was around $96.50 early Wednesday.</li>
-  <li><strong>Gas:</strong> AAA national average $4.15 on Election Day, down from $4.17 Monday and well below the $4.56 May peak. It was $2.98 when the Iran war began Feb. 28.</li>
-  <li><strong>Other:</strong> 10-year Treasury about 4.91–4.95%. Gold up roughly 2.6% to about $4,044. VIX eased to about 19.</li>
-</ul>
-
-<h2>Sports Watercooler</h2>
-<ul>
-  <li><strong>Golf:</strong> PGA Tour's World Wide Technology Championship in Mexico (Ben Griffin defends). The DP World Tour playoffs continue with the Abu Dhabi Championship (Aaron Rai defends). LPGA is at the Toto Japan Classic. LIV's 2026 season is over.</li>
-  <li><strong>Tennis:</strong> At the Paris Masters, Djokovic came back to beat Valentin Vacherot 6-7, 7-5, 6-1. Shelton, Fritz, Tommy Paul, Tien and Michelsen also advanced, and Berrettini beat Nakashima. The WTA Finals start Nov. 8 at Indian Wells, moved from Riyadh over Iran-war security concerns.</li>
-  <li><strong>Squash:</strong> US Open in Philadelphia reaches the quarterfinals today: Asal vs. Makin and Mohamed ElShorbagy vs. Elias for the men; Orfi vs. Subramaniam and ElSherbini vs. Kennedy for the women. Sana Ibrahim upset top American Olivia Weaver 3-0. Finals are Saturday.</li>
-  <li><strong>WWE:</strong> On Raw in Brooklyn, Ethan Page beat Chad Gable for the Intercontinental title. John Cena announced the first John Cena Classic (Dec. 14, Orlando), with Cody Rhodes as the first entrant. Sami Zayn hit Roman Reigns with a Helluva Kick ahead of their Crown Jewel title match.</li>
-  <li><strong>Hockey:</strong> Tuesday: Devils beat Oilers 4-3 in OT, Ducks 5, Canucks 4; Mammoth 3, Maple Leafs 2; Golden Knights 3, Penguins 2. Edmonton is 11-2-2.</li>
-  <li><strong>Soccer:</strong> Champions League Matchday 4: PSG crushed Villarreal 6-0, Bayern won 2-0 at Atlético, Barcelona beat Aston Villa 3-0, Inter won 3-0 at Feyenoord, and Man United came back to beat Roma 3-2. Galatasaray beat Stuttgart 2-0.</li>
-  <li><strong>Football:</strong> In Week 8, Commanders beat Eagles 27-10 on SNF, Bills routed Ravens 36-10 (Lamar Jackson likely headed to IR with a thumb injury), Broncos edged Chiefs 28-24, and Cardinals beat Cowboys 33-30 in OT. Week 9 opens Thursday with Jaguars at Ravens.</li>
 </ul>]]></content:encoded>
 </item>
 </channel>
